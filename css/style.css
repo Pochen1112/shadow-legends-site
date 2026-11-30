@@ -115,6 +115,58 @@ nav.main-nav a:hover,nav.main-nav a.active{
   color:var(--text-on-ink);background:rgba(198,90,46,.22);
 }
 
+
+/* ---------- 手機／窄視窗：導覽列收進漢堡選單 ---------- */
+/* 漢堡按鈕與「回到頂端」按鈕由 js/i18n.js 自動加入，各頁 HTML 不用改 */
+.nav-toggle{display:none;}
+@media (max-width:1100px){
+  .header-inner{position:static;flex-wrap:nowrap;min-height:64px;gap:10px;}
+  .header-left{padding-right:0;flex:1;min-width:0;}
+  .brand{padding:10px 0;font-size:1.05rem;}
+  .brand span{white-space:nowrap;}
+  .lang-switch{position:relative;top:auto;right:auto;flex:none;}
+  .nav-toggle{
+    display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+    flex:none;width:42px;height:42px;background:none;cursor:pointer;
+    border:1px solid #4a3d2c;border-radius:var(--radius);
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:#e8ddc8;transition:transform .2s,opacity .2s;}
+  .nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nav-toggle.open span:nth-child(2){opacity:0;}
+  .nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;flex-wrap:nowrap;gap:0;padding:6px 0 10px;
+    background:var(--ink);border-bottom:1px solid #000;
+    box-shadow:0 12px 24px rgba(0,0,0,.4);
+    max-height:calc(100vh - 64px);overflow-y:auto;
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{
+    white-space:normal;border-radius:0;padding:14px 24px;font-size:.95rem;
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+}
+@media (max-width:640px){
+  .brand small{display:none;}
+  .header-inner{padding:0 16px;}
+  .lang-btn{padding:8px 10px;}
+}
+
+/* ---------- 回到頂端 TOP 按鈕 ---------- */
+.back-to-top{
+  position:fixed;right:18px;bottom:22px;z-index:70;
+  width:48px;height:48px;border-radius:50%;
+  background:var(--lantern-deep);color:#fff;border:1px solid rgba(255,255,255,.25);
+  font-size:.7rem;font-weight:700;letter-spacing:.05em;cursor:pointer;
+  font-family:var(--font-body);line-height:1.1;
+  box-shadow:0 6px 16px rgba(0,0,0,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.back-to-top.show{opacity:1;visibility:visible;transform:none;}
+.back-to-top:hover{background:var(--lantern);}
+
 /* ---------- Hero ---------- */
 .hero{
   position:relative;overflow:hidden;
@@ -210,6 +262,9 @@ section{padding:64px 24px;}
 .img-ph.square{aspect-ratio:1/1;}
 .img-ph.wide{aspect-ratio:16/9;}
 .img-ph.small{aspect-ratio:1/1;}
+
+/* Google 地圖嵌入框 */
+.map-frame{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:var(--radius);}
 
 /* 已放入實際圖片後使用的樣式（幫圖片配上跟 placeholder 一致的外框） */
 .img-box{

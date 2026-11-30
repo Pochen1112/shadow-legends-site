@@ -143,3 +143,49 @@
   window.setSiteLang = setLang;
 
 })();
+
+
+/* ===========================================================
+   版面小工具（每頁都會載入 i18n.js，所以放這裡就全站有效）
+   1. 窄視窗的「漢堡選單」按鈕   2. 右下角「TOP 回到頂端」按鈕
+   不需要在各頁 HTML 另外加東西；樣式在 css/style.css 的對應區塊
+   =========================================================== */
+(function(){
+  function init(){
+    /* ---- 1. 漢堡選單 ---- */
+    var inner = document.querySelector('.header-inner');
+    var nav = document.querySelector('nav.main-nav');
+    if(inner && nav){
+      var t = document.createElement('button');
+      t.type = 'button';
+      t.className = 'nav-toggle';
+      t.setAttribute('aria-label','選單 Menu');
+      t.setAttribute('aria-expanded','false');
+      t.innerHTML = '<span></span><span></span><span></span>';
+      inner.appendChild(t);
+
+      function setOpen(open){
+        nav.classList.toggle('open', open);
+        t.classList.toggle('open', open);
+        t.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      t.addEventListener('click', function(e){ e.stopPropagation(); setOpen(!nav.classList.contains('open')); });
+      nav.addEventListener('click', function(e){ if(e.target.closest('a')) setOpen(false); });
+      document.addEventListener('click', function(e){ if(!e.target.closest('.site-header')) setOpen(false); });
+      window.addEventListener('resize', function(){ if(window.innerWidth > 1100) setOpen(false); });
+    }
+
+    /* ---- 2. 回到頂端 ---- */
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'back-to-top';
+    b.setAttribute('aria-label','回到頂端 Back to top');
+    b.innerHTML = '▲<br>TOP';
+    document.body.appendChild(b);
+    b.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+    function onScroll(){ b.classList.toggle('show', (window.pageYOffset || document.documentElement.scrollTop) > 300); }
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  }
+  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();

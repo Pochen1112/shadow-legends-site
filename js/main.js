@@ -11,7 +11,7 @@ function sendMail(e){
   var subject = encodeURIComponent('網站聯絡表單訊息 - ' + name);
   var body = encodeURIComponent('姓名：' + name + '\n信箱：' + email + '\n\n內容：\n' + msg);
 
-  /* TODO：請把下面 YOUR-EMAIL@example.com 換成劇團實際收信信箱 */
-  window.location.href = 'mailto:YOUR-EMAIL@example.com?subject=' + subject + '&body=' + body;
+  /* 收信信箱：要更換時，只要改下面 mailto: 後面的信箱 */
+  window.location.href = 'mailto:nai_cheng@msn.com?subject=' + subject + '&body=' + body;
   return false;
 }
