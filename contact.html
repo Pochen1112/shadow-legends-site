@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>聯絡 Contact - 影子傳奇劇團</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand">
+        <span class="mark"><img src="images/logo.png" alt="影子傳奇劇團 Logo" onerror="this.style.display='none'"></span>
+        <span data-i18n="brand_name">影子傳奇劇團</span>
+        <small data-i18n="brand_sub">SHADOW LEGENDS DRAMA GROUP</small>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+        <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+        <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+        <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+        <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+        <a href="contact.html" class="active" data-i18n="nav_contact">聯絡 Contact</a>
+        <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+      </nav>
+    </div>
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 <span id="langCurrent">中文</span></button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" data-lang="zh">繁體中文</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+        <li><button type="button" data-lang="ja">日本語</button></li>
+        <li><button type="button" data-lang="ko">한국어</button></li>
+        <li><button type="button" data-lang="fr">Français</button></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="sub" data-i18n="page_sub">CONTACT</div>
+  <h1 data-i18n="page_title">Contact Us</h1>
+</div>
+
+<section>
+  <p style="text-align:center;color:var(--text-soft);max-width:600px;margin:-20px auto 40px;" data-i18n="intro">有任何皮影戲問題歡迎聯繫我們！</p>
+
+  <form class="contact-form" onsubmit="return sendMail(event)">
+    <label data-i18n="label_name">姓名 Name <span class="required">*</span></label>
+    <input type="text" id="f-name" required>
+
+    <label data-i18n="label_email">您的信箱 Email <span class="required">*</span></label>
+    <input type="email" id="f-email" required>
+
+    <label data-i18n="label_message">您要詢問或聯絡的事項，請填寫在下方位置，越詳細越好，謝謝您。How can I help you? <span class="required">*</span></label>
+    <textarea id="f-message" required></textarea>
+
+    <button type="submit" class="btn" data-i18n="btn_submit">送出 Submit</button>
+  </form>
+  <p class="contact-note" data-i18n="form_note">＊ 表示必填欄位。按下「送出」會開啟您的 email 軟體並帶入內容，訊息只會寄到劇團信箱，網站本身不會儲存或上傳任何資料。若您習慣用臉書聯繫，也歡迎直接私訊粉絲頁。</p>
+
+  <div class="location-block">
+    <div>
+      <h3 style="color:var(--lantern-deep);" data-i18n="loc1_name">影子傳奇皮影文化館（龍山寺捷運站聯通）</h3>
+      <p style="color:var(--text-soft);" data-i18n="loc1_addr">龍山文創基地No.19展間<br>
+      台北市萬華區西園路一段145號B2<br>
+      營業時間：11:00-19:00（每週一休館）</p>
+      <p><a href="https://maps.app.goo.gl/KZ7wMPjUuojeB6Hu9" target="_blank" rel="noopener" data-i18n="map_link">👉 地圖按這（MAP）</a></p>
+    </div>
+    <div class="img-ph wide" data-i18n="map_ph">Google 地圖嵌入處<br>（可用 Google 地圖「嵌入地圖」功能貼上 iframe）</div>
+  </div>
+
+  <div class="location-block">
+    <div>
+      <h3 style="color:var(--lantern-deep);" data-i18n="loc2_name">影子傳奇皮影教育館（大理國小校內駐校藝術單位）</h3>
+      <p><a href="https://maps.app.goo.gl/6cWeVBs3GZFWG4UQ6" target="_blank" rel="noopener" data-i18n="map_link">👉 地圖按這（MAP）</a></p>
+    </div>
+    <div class="img-ph wide" data-i18n="map_ph">Google 地圖嵌入處<br>（可用 Google 地圖「嵌入地圖」功能貼上 iframe）</div>
+  </div>
+
+  <div class="social-row" style="margin-top:20px;">
+    <a href="https://www.facebook.com/pecstory1989/" target="_blank" rel="noopener" style="border-color:var(--gold-line);color:var(--text-main);">Facebook</a>
+    <a href="https://www.youtube.com/channel/UC4b33gPXLMQVzNujwVgEPaA/featured" target="_blank" rel="noopener" style="border-color:var(--gold-line);color:var(--text-main);">YouTube</a>
+    <a href="https://www.instagram.com/shadow_legend_1989/" target="_blank" rel="noopener" style="border-color:var(--gold-line);color:var(--text-main);">Instagram</a>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+    <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+    <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+    <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+    <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+    <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+    <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+  </nav>
+  <div style="margin-top:8px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  zh:{ page_sub:'CONTACT', page_title:'Contact Us', intro:'有任何皮影戲問題歡迎聯繫我們！',
+    label_name:'姓名 Name <span class="required">*</span>', label_email:'您的信箱 Email <span class="required">*</span>',
+    label_message:'您要詢問或聯絡的事項，請填寫在下方位置，越詳細越好，謝謝您。How can I help you? <span class="required">*</span>',
+    btn_submit:'送出 Submit',
+    form_note:'＊ 表示必填欄位。按下「送出」會開啟您的 email 軟體並帶入內容，訊息只會寄到劇團信箱，網站本身不會儲存或上傳任何資料。若您習慣用臉書聯繫，也歡迎直接私訊粉絲頁。',
+    loc1_name:'影子傳奇皮影文化館（龍山寺捷運站聯通）',
+    loc1_addr:'龍山文創基地No.19展間<br>台北市萬華區西園路一段145號B2<br>營業時間：11:00-19:00（每週一休館）',
+    map_link:'👉 地圖按這（MAP）', map_ph:'Google 地圖嵌入處<br>（可用 Google 地圖「嵌入地圖」功能貼上 iframe）',
+    loc2_name:'影子傳奇皮影教育館（大理國小校內駐校藝術單位）'
+  },
+  en:{ page_sub:'CONTACT', page_title:'Contact Us', intro:'Have a question about shadow puppetry? We&rsquo;d love to hear from you!',
+    label_name:'Name <span class="required">*</span>', label_email:'Email <span class="required">*</span>',
+    label_message:'How can we help? Please share as much detail as you can. <span class="required">*</span>',
+    btn_submit:'Submit',
+    form_note:'* Required field. Pressing &ldquo;Submit&rdquo; opens your own email app with the message pre-filled &mdash; it goes straight to the troupe&rsquo;s inbox, and nothing is stored or uploaded by this website. You&rsquo;re also welcome to message our Facebook page directly.',
+    loc1_name:'Shadow Legends Culture House (connected to Longshan Temple MRT Station)',
+    loc1_addr:'Longshan Cultural Base, Unit 19<br>B2, No. 145 Sec. 1 Xiyuan Rd, Wanhua Dist., Taipei<br>Hours: 11:00&ndash;19:00 (closed Mondays)',
+    map_link:'👉 View on map', map_ph:'Google Map embed area<br>(paste a Google Maps &ldquo;embed&rdquo; iframe here)',
+    loc2_name:'Shadow Legends Education House (resident arts unit at Dali Elementary School)'
+  },
+  ja:{ page_sub:'CONTACT', page_title:'お問い合わせ', intro:'影絵戲に関するご質問など、お気軽にお問い合わせください！',
+    label_name:'お名前 <span class="required">*</span>', label_email:'メールアドレス <span class="required">*</span>',
+    label_message:'お問い合わせ内容をできるだけ詳しくご記入ください。 <span class="required">*</span>',
+    btn_submit:'送信',
+    form_note:'※必須項目。「送信」を押すとお使いのメールソフトが開き、内容が入力された状態になります。送信先は劇団のメールアドレスのみで、当サイトが情報を保存・送信することはありません。Facebookページへの直接メッセージも歓迎です。',
+    loc1_name:'影子傳奇皮影文化館（龍山寺駅直結）',
+    loc1_addr:'龍山文創基地19号展示室<br>台北市萬華区西園路一段145号B2<br>営業時間：11:00〜19:00（毎週月曜休館）',
+    map_link:'👉 地図を見る（MAP）', map_ph:'Googleマップ埋め込み位置<br>（Googleマップの「地図を埋め込む」機能でiframeを貼り付けてください）',
+    loc2_name:'影子傳奇皮影教育館（大理国民小学校内 常駐アートユニット）'
+  },
+  ko:{ page_sub:'CONTACT', page_title:'문의하기', intro:'그림자극에 대해 궁금한 점이 있으시면 언제든 연락해 주세요!',
+    label_name:'이름 <span class="required">*</span>', label_email:'이메일 <span class="required">*</span>',
+    label_message:'문의하실 내용을 아래에 최대한 자세히 적어주세요. <span class="required">*</span>',
+    btn_submit:'제출',
+    form_note:'＊필수 입력 항목입니다. &#39;제출&#39;을 누르면 사용 중인 이메일 프로그램이 열리고 내용이 자동 입력됩니다. 메시지는 극단 이메일로만 전송되며, 웹사이트 자체는 어떠한 정보도 저장하거나 업로드하지 않습니다. 페이스북 페이지로 바로 메시지를 보내셔도 좋습니다.',
+    loc1_name:'섀도우 레전드 그림자극 문화관（룽산쓰 역과 연결）',
+    loc1_addr:'룽산 문창기지 19호 전시실<br>타이베이시 완화구 시위안로 1단 145호 B2<br>운영시간: 11:00~19:00（매주 월요일 휴관）',
+    map_link:'👉 지도 보기（MAP）', map_ph:'구글 지도 삽입 위치<br>（구글 지도의 &#39;지도 퍼가기&#39; 기능으로 iframe을 붙여넣으세요）',
+    loc2_name:'섀도우 레전드 그림자극 교육관（다리초등학교 내 상주 예술 단체）'
+  },
+  fr:{ page_sub:'CONTACT', page_title:'Contactez-nous', intro:'Une question sur le théâtre d\'ombres&nbsp;? N\'hésitez pas à nous écrire&nbsp;!',
+    label_name:'Nom <span class="required">*</span>', label_email:'E-mail <span class="required">*</span>',
+    label_message:'Merci de détailler votre demande autant que possible. <span class="required">*</span>',
+    btn_submit:'Envoyer',
+    form_note:'* Champ obligatoire. En cliquant sur &laquo;&nbsp;Envoyer&nbsp;&raquo;, votre messagerie s\'ouvrira avec le message pré-rempli &mdash; il sera envoyé directement à la troupe, sans stockage ni transfert de données par ce site. Vous pouvez aussi nous écrire directement sur notre page Facebook.',
+    loc1_name:'Maison culturelle Shadow Legends (reliée à la station de métro Longshan Temple)',
+    loc1_addr:'Base culturelle de Longshan, salle 19<br>B2, n°145 Sec. 1 Xiyuan Rd, Wanhua, Taipei<br>Horaires&nbsp;: 11h00&ndash;19h00 (fermé le lundi)',
+    map_link:'👉 Voir sur la carte', map_ph:'Emplacement pour la carte Google<br>(collez ici l\'iframe &laquo;&nbsp;intégrer une carte&nbsp;&raquo; de Google Maps)',
+    loc2_name:'Maison éducative Shadow Legends (unité artistique résidente à l\'école primaire Dali)'
+  }
+};
+</script>
+<script src="js/main.js"></script>
+<script src="js/i18n.js"></script>
+
+</body>
+</html>

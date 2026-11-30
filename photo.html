@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>活動劇照 Photo - 影子傳奇劇團</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand">
+        <span class="mark"><img src="images/logo.png" alt="影子傳奇劇團 Logo" onerror="this.style.display='none'"></span>
+        <span data-i18n="brand_name">影子傳奇劇團</span>
+        <small data-i18n="brand_sub">SHADOW LEGENDS DRAMA GROUP</small>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+        <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+        <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+        <a href="photo.html" class="active" data-i18n="nav_photo">活動劇照 Photo</a>
+        <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+        <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+        <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+      </nav>
+    </div>
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 <span id="langCurrent">中文</span></button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" data-lang="zh">繁體中文</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+        <li><button type="button" data-lang="ja">日本語</button></li>
+        <li><button type="button" data-lang="ko">한국어</button></li>
+        <li><button type="button" data-lang="fr">Français</button></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="sub" data-i18n="page_sub">PHOTO</div>
+  <h1 data-i18n="page_title">活動劇照</h1>
+</div>
+
+<section>
+  <!--
+    ================================================================
+    這個相簿是「用清單自動產生」的，不是像其他頁面一樣一格一格寫在 HTML 裡。
+
+    ↓↓↓ 給不熟網頁的同仁：新增照片只要做這一步 ↓↓↓
+
+    1. 把照片檔案放進 images/photo/ 這個資料夾
+    2. 往下捲到本頁最下面 <script> 裡的 photoList 清單
+       （搜尋文字「PHOTO_LIST_START」可以快速找到）
+    3. 仿照現有的格式，新增一行，把檔名換成你放進去的照片檔名，例如：
+         'images/photo/photo-56.jpg',
+       （記得每一行最後要有逗號，最後一行可以有逗號也可以沒有）
+    4. 存檔重新整理網頁，照片就會自動出現在下面，不用改這個地方的任何東西
+
+    相反地，如果照片還沒有的話，「不要」在這裡新增空白項目、
+    也不要留佔位圖，清單裡沒寫的，網頁上就不會顯示，這樣訪客
+    不會看到「圖片待補」這種字樣。
+    ================================================================
+  -->
+  <div class="gallery" id="photoGallery"></div>
+</section>
+
+<!-- 燈箱：點縮圖後顯示大圖，下方是可橫向捲動的縮圖滑軌 -->
+<div class="lightbox-overlay" id="lightboxOverlay" hidden>
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <div class="lightbox-body">
+    <button type="button" class="lightbox-nav" id="lightboxPrev" aria-label="Previous">&#10094;</button>
+    <div class="lightbox-main"><img id="lightboxImg" src="" alt=""></div>
+    <button type="button" class="lightbox-nav" id="lightboxNext" aria-label="Next">&#10095;</button>
+  </div>
+  <div class="lightbox-counter" id="lightboxCounter"></div>
+  <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+</div>
+
+<footer>
+  <nav>
+    <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+    <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+    <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+    <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+    <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+    <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+    <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+  </nav>
+  <div style="margin-top:8px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  zh:{ page_sub:'PHOTO', page_title:'活動劇照' },
+  en:{ page_sub:'PHOTO', page_title:'Event Photos' },
+  ja:{ page_sub:'PHOTO', page_title:'活動写真' },
+  ko:{ page_sub:'PHOTO', page_title:'활동 사진' },
+  fr:{ page_sub:'PHOTO', page_title:'Photos des événements' }
+};
+</script>
+<script src="js/i18n.js"></script>
+
+<!-- ================================================================
+     相簿清單設定區 － 這是整頁唯一需要編輯的地方
+     ================================================================
+     PHOTO_LIST_START
+
+     怎麼新增照片：
+       1. 照片檔案放進 images/photo/ 資料夾
+       2. 在下面 photoList 陣列裡「新增一行」，格式是：
+            'images/photo/檔名.jpg',
+          （單引號、檔名、逗號都要留著，照抄格式就好）
+
+     怎麼刪除照片：
+       直接把該行整行刪掉即可（含逗號）
+
+     怎麼調整順序：
+       把整行剪下貼到想要的位置即可，清單裡的順序就是網頁上顯示的順序
+
+     這個清單目前是空的（因為還沒有實際照片檔案），
+     所以這一頁現在看起來會是空白的，這是正常的，
+     等同仁把照片放進 images/photo/ 並在下面列出來，
+     照片就會顯示出來，不會有任何「待補」的提示文字。
+     ================================================================ -->
+<script>
+var photoList = [
+  'images/photo/1.jpg',
+  'images/photo/2.jpg',
+  'images/photo/3.jpg',
+  'images/photo/4.jpg',
+  'images/photo/5.jpg',
+  'images/photo/6.jpg',
+  'images/photo/7.jpg',
+  'images/photo/8.jpg',
+  'images/photo/9.jpg',
+  'images/photo/10.jpg',
+  'images/photo/11.jpg',
+  'images/photo/12.jpg',
+  'images/photo/13.jpg',
+  'images/photo/14.jpg',
+  'images/photo/15.jpg',
+  'images/photo/16.jpg',
+  'images/photo/17.jpg',
+  'images/photo/18.jpg',
+  'images/photo/19.jpg',
+  'images/photo/20.jpg',
+  'images/photo/21.jpg',
+  'images/photo/22.jpg',
+  'images/photo/23.jpg',
+  'images/photo/24.jpg',
+  'images/photo/25.jpg',
+  'images/photo/26.jpg',
+  'images/photo/27.jpg',
+  'images/photo/28.jpg',
+  'images/photo/29.jpg',
+  'images/photo/30.jpg',
+  'images/photo/31.jpg',
+  'images/photo/32.jpg',
+  'images/photo/33.jpg',
+  'images/photo/34.jpg',
+  'images/photo/35.jpg',
+  'images/photo/36.jpg',
+  'images/photo/37.jpg',
+  'images/photo/38.jpg',
+  'images/photo/39.jpg',
+  'images/photo/40.jpg',
+  'images/photo/41.jpg',
+  'images/photo/42.jpg',
+  'images/photo/43.jpg',
+  'images/photo/44.jpg',
+  'images/photo/45.jpg',
+  'images/photo/46.jpg',
+  'images/photo/47.jpg',
+  'images/photo/48.jpg',
+  'images/photo/49.jpg',
+  'images/photo/50.jpg',
+  'images/photo/51.jpg',
+  'images/photo/52.jpg',
+  'images/photo/53.jpg',
+  'images/photo/54.jpg',
+  'images/photo/55.jpg',
+  'images/photo/56.jpg',
+  'images/photo/57.jpg',
+  'images/photo/58.jpg',
+  'images/photo/59.jpg',
+];
+
+(function(){
+  var container = document.getElementById('photoGallery');
+
+  photoList.forEach(function(src, index){
+    var box = document.createElement('div');
+    box.className = 'img-box square';
+    var img = document.createElement('img');
+    img.src = src;
+    img.alt = '';
+    img.loading = 'lazy';
+    box.appendChild(img);
+    box.addEventListener('click', function(){ openLightbox(index); });
+    container.appendChild(box);
+  });
+  // 清單是空的時候，container 就保持空白，什麼都不會顯示 －
+  // 這是刻意設計的行為，不用另外處理「沒有照片」的情況。
+
+  /* ----------------------------------------------------------------
+     燈箱功能：點縮圖看大圖，下方滑軌可以切換到別張照片。
+     這段程式碼不需要同仁修改，新增/刪除照片只要維護上面的
+     photoList 清單，燈箱會自動跟著更新，不用另外處理。
+     ---------------------------------------------------------------- */
+  var overlay   = document.getElementById('lightboxOverlay');
+  var mainImg   = document.getElementById('lightboxImg');
+  var counter   = document.getElementById('lightboxCounter');
+  var thumbsBox = document.getElementById('lightboxThumbs');
+  var closeBtn  = document.getElementById('lightboxClose');
+  var prevBtn   = document.getElementById('lightboxPrev');
+  var nextBtn   = document.getElementById('lightboxNext');
+  var current   = 0;
+
+  // 產生縮圖滑軌（跟主相簿共用同一份 photoList，不用重複維護）
+  photoList.forEach(function(src, index){
+    var t = document.createElement('img');
+    t.src = src;
+    t.alt = '';
+    t.addEventListener('click', function(){ showImage(index); });
+    thumbsBox.appendChild(t);
+  });
+
+  function showImage(index){
+    if(photoList.length === 0) return;
+    current = (index + photoList.length) % photoList.length; // 超出範圍時自動循環
+    mainImg.src = photoList[current];
+    counter.textContent = (current + 1) + ' / ' + photoList.length;
+    var thumbEls = thumbsBox.querySelectorAll('img');
+    thumbEls.forEach(function(el, i){
+      el.classList.toggle('active', i === current);
+    });
+    thumbEls[current].scrollIntoView({ inline:'center', block:'nearest' });
+  }
+
+  function openLightbox(index){
+    if(photoList.length === 0) return;
+    overlay.hidden = false;
+    document.body.style.overflow = 'hidden'; // 打開燈箱時鎖住背景捲動
+    showImage(index);
+  }
+
+  function closeLightbox(){
+    overlay.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  window.openLightbox = openLightbox; // 讓上面的縮圖點擊事件可以呼叫到
+
+  closeBtn.addEventListener('click', closeLightbox);
+  prevBtn.addEventListener('click', function(){ showImage(current - 1); });
+  nextBtn.addEventListener('click', function(){ showImage(current + 1); });
+
+  // 點擊灰色背景（非圖片本身）也可以關閉
+  overlay.addEventListener('click', function(e){
+    if(e.target === overlay){ closeLightbox(); }
+  });
+
+  // 鍵盤操作：Esc 關閉、左右鍵切換照片
+  document.addEventListener('keydown', function(e){
+    if(overlay.hidden) return;
+    if(e.key === 'Escape'){ closeLightbox(); }
+    if(e.key === 'ArrowLeft'){ showImage(current - 1); }
+    if(e.key === 'ArrowRight'){ showImage(current + 1); }
+  });
+})();
+</script>
+<!-- PHOTO_LIST_END -->
+
+</body>
+</html>

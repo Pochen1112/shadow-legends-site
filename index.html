@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>影子傳奇劇團 - 首頁 Home</title>
+<meta name="description" content="皮影戲">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand">
+        <span class="mark"><img src="images/logo.png" alt="影子傳奇劇團 Logo" onerror="this.style.display='none'"></span>
+        <span data-i18n="brand_name">影子傳奇劇團</span>
+        <small data-i18n="brand_sub">SHADOW LEGENDS DRAMA GROUP</small>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" class="active" data-i18n="nav_home">首頁 Home</a>
+        <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+        <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+        <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+        <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+        <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+        <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+      </nav>
+    </div>
+
+    <!-- 語言切換器：不熟程式的同仁不用動這一區，翻譯內容都在 js/i18n.js 或每頁的 PAGE_I18N 裡改 -->
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+        🌐 <span id="langCurrent">中文</span>
+      </button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" data-lang="zh">繁體中文</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+        <li><button type="button" data-lang="ja">日本語</button></li>
+        <li><button type="button" data-lang="ko">한국어</button></li>
+        <li><button type="button" data-lang="fr">Français</button></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow" data-i18n="hero_eyebrow">光 · 影 · 傳 · 承</div>
+  <h1 data-i18n="hero_title">影 子 傳 奇 劇 團<span class="en">Shadow Legends Drama Group</span></h1>
+  <div class="founded" data-i18n="hero_founded">Set up 1989 ＠艋舺</div>
+  <div class="social-row">
+    <a href="http://pili.app/fb/SPgbsgan" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.youtube.com/channel/UC4b33gPXLMQVzNujwVgEPaA/featured" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/shadow_legend_1989/" target="_blank" rel="noopener">Instagram</a>
+    <a href="contact.html" data-i18n="btn_contact_us">聯絡我們</a>
+  </div>
+
+  <svg class="puppet-silhouette" viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g fill="#0e0c09" opacity="0.9">
+      <circle cx="150" cy="40" r="18"/><rect x="142" y="55" width="16" height="15"/>
+      <path d="M600 15 q20 0 20 25 q0 20 -20 20 q-20 0 -20 -20 q0 -25 20 -25 Z"/>
+      <rect x="595" y="60" width="10" height="10"/>
+      <circle cx="1000" cy="38" r="14"/><rect x="994" y="52" width="12" height="18"/>
+      <path d="M300 45 q15 -20 30 0 q-15 15 -30 0 Z"/>
+      <path d="M850 40 q10 -15 22 -2 q-6 12 -22 2 Z"/>
+    </g>
+  </svg>
+</section>
+
+<section>
+  <div class="section-title">
+    <span class="sub" data-i18n="about_sub">ABOUT US</span>
+    <h2 class="zh" data-i18n="about_title">關於我們</h2>
+  </div>
+
+  <!-- 團隊活動照片：整條滿版橫幅。放圖片時直接把 img-ph 換成
+       <img class="img-box wide" src="images/xxx.jpg">，data-i18n 標籤不用動 -->
+  <div><img src="images/首頁/首頁照.jpg" alt="團隊活動照片" style="display:block; margin:0 auto 40px; max-width:100%;"></div>
+
+  <div class="about-flow">
+    <figure class="founder-figure">
+      <div class="img-box"><img src="images/首頁/老蕭.jpg" alt="劇團創辦人 蕭如訓老師"></div>
+      <figcaption data-i18n="founder_caption">劇團創辦人 蕭如訓 老師</figcaption>
+    </figure>
+    <p data-i18n="about_p1">影子傳奇劇團「傳」為傳承，「奇」象徵光影交織的奇幻故事。蕭如訓老師於1989年創立民藝皮影戲研習館，這是全台第一間私人皮影戲研習館。1997年，創辦影子傳奇劇團，並於2001年正式登記為臺北市職業表演團體。劇團以台灣早期台北市發源地艋舺為基地，帶著家族成員與熱愛皮影戲的朋友們一同推廣皮影戲文化。團隊宗旨著重「教育傳承工程」：從幼稚園的啟蒙，國小中學的深耕教育，並扎根學校成立皮影戲社團，透過循序漸進的薰陶，保留傳統皮影戲的精髓，讓台灣皮影戲的文化永續傳承。</p>
+    <p data-i18n="about_p2">皮影戲又稱皮猴戲，是台灣三大偶戲之一，一張布兩隻手幾盞燈，光與影之間產生了奇幻的魔法，影窗述說著各種精彩故事。劇團的目標是通過教育和表演，逐步將皮影戲的文化轉移到下一世代，我們顛覆傳統、改良傳統，但決不拋棄傳統的態度，既創新又保留了傳統藝術形式的永恆本質，並以當代的手法演繹，與觀眾找到共鳴，這樣台灣皮影戲文化才能永續傳承下去，不再因時代的變遷而被遺忘。</p>
+    <p data-i18n="about_p3">劇團將戲偶演譯與多元藝術結合，創造出精彩而令人難忘的演出，它們能是傳統的劇目也可能是新創故事，使用不同風格和材料的戲偶，並透過細膩的動作和表情，將故事情節傳達給觀眾，這種獨特的藝術形式可以讓觀眾享受到戲劇的魅力，同時欣賞到傳統戲偶藝術的精湛技巧。</p>
+  </div>
+
+  <div style="max-width:720px;margin:44px auto 0;">
+    <div style="position:relative;padding-top:56.25%;background:#000;border-radius:var(--radius);overflow:hidden;">
+      <iframe src="https://www.youtube.com/embed/CG4cak12B0E?wmode=opaque" title="影子傳奇劇團 宣傳影片" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+    <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+    <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+    <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+    <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+    <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+    <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+  </nav>
+  <div class="social-row">
+    <a href="http://pili.app/fb/SPgbsgan" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.youtube.com/channel/UC4b33gPXLMQVzNujwVgEPaA/featured" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/shadow_legend_1989/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <div style="margin-top:18px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
+</footer>
+
+<!-- 本頁專屬的翻譯內容：之後要改中文或補其他語言的文字，就是改這裡 -->
+<script>
+window.PAGE_I18N = {
+  zh: {
+    hero_eyebrow: '光 · 影 · 傳 · 承',
+    hero_title: '影 子 傳 奇 劇 團<span class="en">Shadow Legends Drama Group</span>',
+    hero_founded: 'Set up 1989 ＠艋舺',
+    about_sub: 'ABOUT US',
+    about_title: '關於我們',
+    photo_caption: '團隊活動照片<br>（圖片待補）',
+    founder_photo_caption: '劇團創辦人<br>蕭如訓 老師<br>（圖片待補）',
+    founder_caption: '劇團創辦人 蕭如訓 老師',
+    about_p1: '影子傳奇劇團「傳」為傳承，「奇」象徵光影交織的奇幻故事。蕭如訓老師於1989年創立民藝皮影戲研習館，這是全台第一間私人皮影戲研習館。1997年，創辦影子傳奇劇團，並於2001年正式登記為臺北市職業表演團體。劇團以台灣早期台北市發源地艋舺為基地，帶著家族成員與熱愛皮影戲的朋友們一同推廣皮影戲文化。團隊宗旨著重「教育傳承工程」：從幼稚園的啟蒙，國小中學的深耕教育，並扎根學校成立皮影戲社團，透過循序漸進的薰陶，保留傳統皮影戲的精髓，讓台灣皮影戲的文化永續傳承。',
+    about_p2: '皮影戲又稱皮猴戲，是台灣三大偶戲之一，一張布兩隻手幾盞燈，光與影之間產生了奇幻的魔法，影窗述說著各種精彩故事。劇團的目標是通過教育和表演，逐步將皮影戲的文化轉移到下一世代，我們顛覆傳統、改良傳統，但決不拋棄傳統的態度，既創新又保留了傳統藝術形式的永恆本質，並以當代的手法演繹，與觀眾找到共鳴，這樣台灣皮影戲文化才能永續傳承下去，不再因時代的變遷而被遺忘。',
+    about_p3: '劇團將戲偶演譯與多元藝術結合，創造出精彩而令人難忘的演出，它們能是傳統的劇目也可能是新創故事，使用不同風格和材料的戲偶，並透過細膩的動作和表情，將故事情節傳達給觀眾，這種獨特的藝術形式可以讓觀眾享受到戲劇的魅力，同時欣賞到傳統戲偶藝術的精湛技巧。'
+  },
+  en: {
+    hero_eyebrow: 'LIGHT · SHADOW · LEGACY',
+    hero_title: 'Shadow Legends Drama Group',
+    hero_founded: 'Founded 1989 in Bangka, Taipei',
+    about_sub: 'ABOUT US',
+    about_title: 'About Us',
+    photo_caption: 'Troupe activity photo<br>(image coming soon)',
+    founder_photo_caption: 'Founder<br>Mr. Hsiao Ju-hsun<br>(image coming soon)',
+    founder_caption: 'Founder, Mr. Hsiao Ju-hsun',
+    about_p1: 'The name &ldquo;Shadow Legends&rdquo; reflects our mission: passing on a legacy, and the fantastical stories woven from light and shadow. In 1989, Mr. Hsiao Ju-hsun founded Taiwan&rsquo;s first private shadow puppetry workshop. In 1997 he established the Shadow Legends Drama Group, officially registered as a professional performing arts group in Taipei City in 2001. Based in Bangka (Wanhua), one of Taipei&rsquo;s earliest historic districts, the troupe works alongside family members and fellow shadow-puppetry enthusiasts to promote this traditional art form. Our mission centres on an &ldquo;education-based heritage programme&rdquo; &mdash; nurturing appreciation from kindergarten through middle school and helping schools establish their own shadow puppetry clubs &mdash; so that, step by step, the essence of traditional Taiwanese shadow puppetry can be preserved and passed on for generations to come.',
+    about_p2: 'Shadow puppetry, also known as &ldquo;monkey-skin theatre,&rdquo; is one of Taiwan&rsquo;s three major traditional puppet arts. With just a screen, two hands and a few lamps, the interplay of light and shadow creates magic, and the glowing screen tells one captivating story after another. Our goal is to pass this culture on to the next generation through education and performance. We challenge and refine tradition, but never abandon it &mdash; innovating while preserving the timeless essence of this art form, and reinterpreting it through contemporary means to resonate with today&rsquo;s audiences. Only this way can Taiwan&rsquo;s shadow puppetry culture endure, rather than fade with the times.',
+    about_p3: 'By blending puppet performance with a wide range of art forms, the troupe creates unforgettable productions &mdash; from traditional repertoire to brand-new original stories &mdash; using puppets of different styles and materials. Through delicate movement and expression, each story is brought vividly to life for the audience. This unique art form lets viewers enjoy the charm of theatre while appreciating the masterful craftsmanship of traditional puppet artistry.'
+  },
+  ja: {
+    hero_eyebrow: '光・影・伝承',
+    hero_title: 'シャドウ・レジェンズ劇団',
+    hero_founded: '1989年 台北・艋舺にて設立',
+    about_sub: 'ABOUT US',
+    about_title: '私たちについて',
+    photo_caption: '団体活動写真<br>（画像準備中）',
+    founder_photo_caption: '創設者<br>蕭如訓 先生<br>（画像準備中）',
+    founder_caption: '劇団創設者　蕭如訓 先生',
+    about_p1: '「影子傳奇（シャドウ・レジェンズ）」という名前には、伝承への思いと、光と影が織りなす幻想的な物語への思いが込められています。蕭如訓先生は1989年に台湾初となる民間の影絵人形劇研究館を設立。1997年に影子傳奇劇団を創設し、2001年には台北市の職業劇団として正式に登録されました。劇団は台北発祥の地である艋舺（バンカ）を拠点とし、家族や影絵芸術を愛する仲間たちとともに、その文化の普及に努めています。幼稚園での入門から小中学校での本格的な教育、そして学校内での影絵クラブ設立まで、「教育による伝承」を活動の軸に据え、段階的な体験を通じて伝統的な影絵劇の神髄を守り、台湾の影絵文化を次世代へと受け継いでいくことを目指しています。',
+    about_p2: '影絵人形劇（皮影戲）は「皮猴戲」とも呼ばれ、台湾三大人形劇の一つです。一枚の布と二本の手、そしていくつかの灯りだけで、光と影の間に幻想的な魔法が生まれ、その影窗はさまざまな物語を語りかけます。劇団の目標は、教育と公演を通じて影絵文化を次世代へと少しずつ受け継いでいくことです。私たちは伝統を覆し、改良することはあっても、決して伝統を捨てることはありません。革新をしながらも伝統芸術の永遠の本質を守り、現代的な手法で演じることで観客との共感を生み出す&mdash;&mdash;そうすることで、台湾の影絵文化が時代の変化によって忘れ去られることなく、末永く受け継がれていくと信じています。',
+    about_p3: '劇団は人形劇の演出をさまざまな芸術と組み合わせ、印象深い舞台を生み出しています。演目は伝統的な物語のこともあれば、新たに創作したオリジナルストーリーのこともあり、異なる様式や素材の人形を用い、繊細な動きと表情を通じて物語を観客に伝えます。この独特な芸術形式によって、観客は演劇としての魅力を楽しむと同時に、伝統的な人形芸術の卓越した技巧を味わうことができます。'
+  },
+  ko: {
+    hero_eyebrow: '빛 · 그림자 · 전승',
+    hero_title: '섀도우 레전드 극단',
+    hero_founded: '1989년 타이베이 멍샤에서 설립',
+    about_sub: 'ABOUT US',
+    about_title: '소개',
+    photo_caption: '단체 활동 사진<br>（이미지 준비 중）',
+    founder_photo_caption: '창립자<br>샤오루쉰 선생님<br>（이미지 준비 중）',
+    founder_caption: '극단 창립자 샤오루쉰(蕭如訓) 선생님',
+    about_p1: '&#39;섀도우 레전드(影子傳奇)&#39;라는 이름에는 전승의 의미와, 빛과 그림자가 어우러져 만들어내는 환상적인 이야기를 상징하는 의미가 담겨 있습니다. 샤오루쉰 선생님은 1989년 대만 최초의 민간 그림자 인형극 연구관을 설립했습니다. 1997년에는 섀도우 레전드 극단을 창단했고, 2001년 타이베이시 정식 직업 공연 단체로 등록되었습니다. 극단은 타이베이 초기 발상지인 멍샤(艋舺)를 거점으로, 가족과 그림자극을 사랑하는 동료들과 함께 이 문화를 널리 알리고 있습니다. 유치원 단계의 입문 교육부터 초·중학교의 심화 교육, 그리고 학교 내 그림자극 동아리 설립까지 이어지는 &#39;교육을 통한 전승&#39;을 핵심 목표로 삼아, 단계적인 배움을 통해 전통 그림자극의 정수를 지키고 대만의 그림자극 문화가 대대손손 이어지도록 힘쓰고 있습니다.',
+    about_p2: '그림자 인형극(皮影戲)은 &#39;피후희(皮猴戲)&#39;라고도 불리며, 대만의 3대 전통 인형극 중 하나입니다. 천 한 장과 두 손, 그리고 몇 개의 조명만으로 빛과 그림자 사이에서 환상적인 마법이 펼쳐지고, 그림자 스크린은 다채로운 이야기를 들려줍니다. 극단의 목표는 교육과 공연을 통해 그림자극 문화를 다음 세대로 한 걸음씩 전하는 것입니다. 우리는 전통을 뒤엎고 개선하되, 결코 전통을 저버리지 않습니다. 혁신하면서도 전통 예술 형식의 변치 않는 본질을 지키고, 동시대적인 방식으로 재해석하여 관객과 공감을 이루어냅니다. 이렇게 함으로써 대만의 그림자극 문화가 시대의 변화 속에서도 잊히지 않고 영원히 이어질 수 있다고 믿습니다.',
+    about_p3: '극단은 인형극 연출을 다양한 예술과 결합하여 인상 깊고 잊을 수 없는 공연을 만들어냅니다. 공연 레퍼토리는 전통 극일 수도, 새롭게 창작된 이야기일 수도 있으며, 서로 다른 스타일과 재질의 인형을 사용해 섬세한 동작과 표정으로 이야기를 관객에게 전달합니다. 이러한 독특한 예술 형식을 통해 관객은 연극의 매력을 즐기는 동시에 전통 인형극 예술의 뛰어난 기교를 감상할 수 있습니다.'
+  },
+  fr: {
+    hero_eyebrow: 'LUMIÈRE · OMBRE · HÉRITAGE',
+    hero_title: 'Troupe Shadow Legends',
+    hero_founded: 'Fondée en 1989 à Bangka, Taipei',
+    about_sub: 'ABOUT US',
+    about_title: 'À propos',
+    photo_caption: 'Photo d\'activité de la troupe<br>(image à venir)',
+    founder_photo_caption: 'Fondateur<br>M. Hsiao Ju-hsun<br>(image à venir)',
+    founder_caption: 'Fondateur, M. Hsiao Ju-hsun',
+    about_p1: 'Le nom &laquo;&nbsp;Shadow Legends&nbsp;&raquo; porte un double sens&nbsp;: la transmission d&rsquo;un h&eacute;ritage et les r&eacute;cits fantastiques n&eacute;s du jeu de la lumi&egrave;re et de l&rsquo;ombre. En 1989, M. Hsiao Ju-hsun a fond&eacute; le premier atelier priv&eacute; de th&eacute;&acirc;tre d&rsquo;ombres de Ta&iuml;wan. En 1997, il a cr&eacute;&eacute; la troupe Shadow Legends, officiellement enregistr&eacute;e en 2001 comme compagnie de spectacle professionnelle &agrave; Taipei. Bas&eacute;e &agrave; Bangka (Wanhua), l&rsquo;un des quartiers historiques fondateurs de Taipei, la troupe &oelig;uvre aux c&ocirc;t&eacute;s de sa famille et de passionn&eacute;s de th&eacute;&acirc;tre d&rsquo;ombres pour promouvoir cet art traditionnel. Sa mission repose sur un &laquo;&nbsp;programme &eacute;ducatif de transmission&nbsp;&raquo;&nbsp;: sensibiliser d&egrave;s la maternelle, approfondir l&rsquo;enseignement au primaire et au coll&egrave;ge, et aider les &eacute;coles &agrave; cr&eacute;er leurs propres clubs de th&eacute;&acirc;tre d&rsquo;ombres &mdash; afin de pr&eacute;server, &eacute;tape par &eacute;tape, l&rsquo;essence de cet art traditionnel et d&rsquo;assurer sa transmission aux g&eacute;n&eacute;rations futures.',
+    about_p2: 'Le th&eacute;&acirc;tre d&rsquo;ombres, aussi appel&eacute; &laquo;&nbsp;th&eacute;&acirc;tre de la peau de singe&nbsp;&raquo;, est l&rsquo;un des trois grands arts traditionnels de marionnettes de Ta&iuml;wan. Avec un simple &eacute;cran, deux mains et quelques lampes, le jeu de la lumi&egrave;re et de l&rsquo;ombre cr&eacute;e une v&eacute;ritable magie, et l&rsquo;&eacute;cran lumineux raconte une multitude d&rsquo;histoires captivantes. L&rsquo;objectif de la troupe est de transmettre cette culture aux g&eacute;n&eacute;rations futures par l&rsquo;&eacute;ducation et la repr&eacute;sentation. Nous bousculons et am&eacute;liorons la tradition, mais ne l&rsquo;abandonnons jamais&nbsp;: nous innovons tout en pr&eacute;servant l&rsquo;essence intemporelle de cet art traditionnel, en le r&eacute;interpr&eacute;tant avec des moyens contemporains pour toucher le public d&rsquo;aujourd&rsquo;hui. C&rsquo;est ainsi que la culture du th&eacute;&acirc;tre d&rsquo;ombres ta&iuml;wanais pourra perdurer, sans jamais tomber dans l&rsquo;oubli au fil du temps.',
+    about_p3: 'En associant l&rsquo;art de la marionnette &agrave; des formes artistiques vari&eacute;es, la troupe cr&eacute;e des spectacles m&eacute;morables et captivants, qu&rsquo;il s&rsquo;agisse de pi&egrave;ces traditionnelles ou d&rsquo;histoires enti&egrave;rement originales. &Agrave; l&rsquo;aide de marionnettes aux styles et mat&eacute;riaux vari&eacute;s, elle transmet chaque r&eacute;cit au public gr&acirc;ce &agrave; des mouvements et des expressions d&rsquo;une grande finesse. Cette forme d&rsquo;art singuli&egrave;re permet au public de savourer la magie du th&eacute;&acirc;tre tout en admirant la ma&icirc;trise technique de l&rsquo;art traditionnel de la marionnette.'
+  }
+};
+</script>
+<script src="js/i18n.js"></script>
+
+</body>
+</html>

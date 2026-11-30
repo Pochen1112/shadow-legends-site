@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最新消息 News - 影子傳奇劇團</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand">
+        <span class="mark"><img src="images/logo.png" alt="影子傳奇劇團 Logo" onerror="this.style.display='none'"></span>
+        <span data-i18n="brand_name">影子傳奇劇團</span>
+        <small data-i18n="brand_sub">SHADOW LEGENDS DRAMA GROUP</small>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+        <a href="news.html" class="active" data-i18n="nav_news">最新消息 News</a>
+        <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+        <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+        <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+        <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+        <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+      </nav>
+    </div>
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 <span id="langCurrent">中文</span></button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" data-lang="zh">繁體中文</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+        <li><button type="button" data-lang="ja">日本語</button></li>
+        <li><button type="button" data-lang="ko">한국어</button></li>
+        <li><button type="button" data-lang="fr">Français</button></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="sub" data-i18n="page_sub">NEWS</div>
+  <h1 data-i18n="page_title">Ｎｅｗｓ 活動速報</h1>
+</div>
+
+<section>
+  <!--
+    ================================================================
+    給不熟網頁的同仁：這裡是「重點活動卡片」區，目前有兩張卡片
+    （event1、event2），排版比較大張、有照片，適合放正在報名中、
+    比較重要的活動。
+
+    ▸ 新增一張重點活動卡片：
+      複製「一整個」<div class="card">...</div> 區塊
+      （從 <div class="card"> 開始到對應的 </div> 結束），
+      貼在最後一張卡片後面，改掉標題、內容、時間、地點、按鈕連結。
+      裡面 data-i18n="event1_xxx" 請全部改成沒用過的名字
+      （例如 event3_xxx），並到本頁最下面 <script> 的 PAGE_I18N
+      裡，比照 event1／event2 的格式新增一組對應翻譯內容
+      （英日韓法文可以先留白或先放中文，之後再請人補）。
+
+    ▸ 活動結束後：
+      把該活動的整個 <div class="card">...</div> 刪掉，
+      改成在下面「劇團精彩紀錄」的清單裡新增一行歷史紀錄即可
+      （見下方 news-log 的說明）。
+    ================================================================
+  -->
+  <div class="card">
+    <div>
+      <h3 data-i18n="event1_title">【燈影神話台北-艋舺光影行動】皮影親子工作坊</h3>
+      <p data-i18n="event1_desc">讓皮影戲開啟你人生的「戲胞」！ ༄聽故事 × 看戲劇 × 動手做༄ 媽祖主題故事，豐富有趣的皮影體驗活動，不僅增進親子感情，更是認識文化與開拓藝術視野的最佳途徑。</p>
+      <p class="meta" data-i18n="event1_time"><strong>【活動時間】</strong><br>
+      7/12（日）14:00～16:30｜7/26（日）14:00～16:30<br>
+      8/22（六）14:00～16:30｜8/23（日）14:00～16:30</p>
+      <p class="meta" data-i18n="event1_audience"><strong>【活動報名對象】</strong>建議3-10歲以上兒童參與，活動中可親子共做，一同創作專屬皮影戲偶喔！</p>
+      <p class="meta" data-i18n="event1_place"><strong>【活動地點】</strong>影子傳奇皮影文化館（龍山寺捷運站連通）</p>
+      <a class="btn" href="https://www.accupass.com/go/pec20260712" target="_blank" rel="noopener" data-i18n="event1_btn">活動內容&購票去</a>
+    </div>
+    <div class="img-box"><img src="images/news-event1.jpg" alt=""></div>
+  </div>
+
+  <div class="card">
+    <div>
+      <h3 data-i18n="event2_title">【泰雅射日傳說】原民皮影親子劇 ✦ 皮影工作坊</h3>
+      <p data-i18n="event2_desc">非常抱歉，因風雨停班停課，合作單位無法北上演出，延期至7/19（日），再次感謝大家支持！講述了泰雅族的勇士們為了解決兩個太陽造成的族群生存問題，由族人神鳥「希利克」帶領勇士，踏上了射日的奇幻旅程。</p>
+      <p class="meta" data-i18n="event2_time"><strong>延期：【活動時間】</strong><br>戲劇演出場次：7/19（日）13:30，免費排隊入場。<br>戲偶DIY體驗：7/19（日）14:30，網路付費報名參加。</p>
+      <p class="meta" data-i18n="event2_audience"><strong>【活動對象】</strong>全年齡皆可參與，演出活動後可體驗原民樂器，歡迎親子參與！</p>
+      <p class="meta" data-i18n="event2_place"><strong>【活動地點】</strong>臺北市龍山文創基地－多功能展演廳<br>
+      指導單位：臺北市政府文化局｜主辦單位：影子傳奇劇團｜演出單位：新竹縣大肚國小皮影隊</p>
+    </div>
+    <div class="img-box"><img src="images/news-event2.jpg" alt=""></div>
+  </div>
+
+  <div class="section-title" style="margin-top:64px;">
+    <span class="sub" data-i18n="record_sub">RECORD</span>
+    <h2 class="zh" data-i18n="record_title">劇團精彩紀錄🎞️</h2>
+  </div>
+
+  <!--
+    ================================================================
+    給不熟網頁的同仁：這裡是「歷史活動紀錄」，一行一個活動，
+    由新到舊排列。這區塊「不需要」碰任何 data-i18n 或多語言設定，
+    是全站少數可以直接改中文就生效的地方，最簡單。
+
+    ▸ 新增一筆紀錄：
+      複製下面「任何一行」<p>...</p>（整行複製，含頭尾的 <p> 和 </p>），
+      貼到這排註解「正下方」（也就是清單最上面，因為由新到舊排），
+      把日期和內容改成新的活動即可。範例格式：
+        <p>▲ 2026.09.01《活動名稱》地點或說明</p>
+      前面的「▲」符號、日期格式（yyyy.mm.dd）盡量維持一致，
+      看起來才會整齊。
+
+    ▸ 刪除一筆紀錄：把該行整行（含 <p> </p>）刪掉即可。
+
+    ▸ 加粗強調文字：重要的部分可以用 <strong>文字</strong> 包起來，
+      例如得獎消息，可以參考清單裡「劇團榮獲...」那幾行的寫法。
+
+    ▸ 語言版本：這個歷史紀錄目前只有中文版，其他語言（英/日/韓/法）
+      瀏覽這頁時，這一段仍然會顯示中文，這是刻意的設計，因為紀錄
+      數量太多、不是主要给外國訪客看的內容。如果之後真的需要翻譯，
+      工程量較大，需要另外安排。
+    ================================================================ -->
+  <div class="news-log">
+    <p>▲ 2026.04.26《影子傳奇舞皮影》文化就在巷子裡-社區藝術巡禮 ＠北市文山區興安里</p>
+    <p>▲ 2026.04.24《T小姐與A先生跳島旅行》科技藝術校迴皮影開場演出　主辦：新北市文化基金會</p>
+    <p>▲ 2026.04.04《兒童瘋媽祖》皮影親子工作坊 ＠影子傳奇皮影文化館</p>
+    <p>▲ 2026.03.14《一日小小操偶師》皮影戲體驗工作坊　主辦：台北市客家文化基金會</p>
+    <p>▲ 2026.03.08《借不到的借扇》戲劇表演活動　主辦：萬華慈濟精舍</p>
+    <p>▲ 2026.02.21《皮猴好好玩》戲劇表演活動　主辦：桃園市兒童美術館</p>
+    <p>▲ 2026.01.02《神馬都贏》新春皮影工作坊 8 場次 ＠影子傳奇皮影文化館</p>
+    <p>▲ 2025.11.28《打狗山傳奇》進城藝遊系列活動　主辦：壽山國家自然公園管理處</p>
+    <p>▲ 2025.11.25《迷你蹦！Mini Boom！》展覽開幕活動 ＠桃園市兒童美術館</p>
+    <p>▲ 2025.11.22《光影弄皮猴》文化就在巷子裡-社區藝術巡禮＠北市中正區三愛里</p>
+    <p>▲ 2025.11.08《花創文化月》皮影戲展演活動 ＠花蓮文化創意產業園區</p>
+    <p>▲ 2025.09.27 第四屆《做伙來做皮猴戲尪仔》傳統皮影戲偶體驗課程 ＠影子傳奇皮影文化館</p>
+    <p>▲ 2025.09.11 <strong>劇團榮獲教育部《2025全國杏壇芬芳獎》</strong>為臺灣皮影戲藝術與文化教育扎根</p>
+    <p>▲ 2025.09.02 守護《海羊》從偶開始 校園巡演　補助：海洋委員會、台北市文化局</p>
+    <p>▲ 2025.08.09《光影列車・臺灣號》鐵道皮影劇（開FUN日）　指導：國家鐵道博物館</p>
+    <p>▲ 2025.08.02《燈影神話台北》台北市皮影戲公共藝術三週系列活動　指導：台北市文化局</p>
+    <p>▲ 2025.07.13《悟空借扇》皮影戲劇 偶多元文化之身-夏偶奇遇記　指導：國立臺灣博物館</p>
+    <p>▲ 2025.06.28《回憶泡影》客家皮影劇 ＠台北市客家文化主題公園　指導：財團法人台北市客家文化基金會</p>
+    <p>▲ 2025.05.29 新北全科日《影子出任務：蓄電獸的魔法秘密》開幕展演　指導：新北教育局、淡江大學、台灣電力公司、明碁電子</p>
+    <p>▲ 2025.05.17《集應有戲》景美集應廟文化展演　指導：文化部文化資產局、萬芳高中</p>
+    <p>▲ 2025.04.04《兒童龍來玩》童玩+皮影親子工作坊（4/4-4/5 三場次）＠影子傳奇皮影文化館</p>
+    <p>▲ 2025.02.07《皮影好好玩》寒假營　嘉義市政府社會處</p>
+    <p>▲ 2025.01.19《蛇來蛇影》新春皮影工作坊 10 場次 ＠影子傳奇皮影文化館</p>
+    <p>▲ 2025.01.18 基隆圖書館《閱讀 x 皮影》閱讀推廣打開皮影新視野</p>
+    <p>▲ 2024.11.18 <strong>劇團榮獲《113年臺北市杏壇芬芳獎》</strong>透過教育為臺灣皮影戲文化向下扎根</p>
+    <p>▲ 2024.11.08 2024《台灣科普環島列車》科學皮影 ＠新北市菁桐國小　指導：國家科學及技術委員會、淡江大學、明碁電子</p>
+    <p>▲ 2024.11.02《在地之聲》親子做伙來看戲 ＠新北市立圖書館泰山分館</p>
+    <p>▲ 2024.10.13《回憶泡影》客家皮影劇 ＠台北市客家文化主題公園　指導：財團法人台北市客家文化基金會</p>
+    <p>▲ 2024.09.29 第三屆《做伙來做皮猴戲尪仔》傳統皮影戲偶體驗課程 ＠影子傳奇皮影文化館</p>
+    <p>▲ 2024.09.14《海羊》皮影戲劇暨工作坊 ＠澎湖縣水產種苗繁殖場　指導：澎湖縣政府農漁局</p>
+    <p>▲ 2024.09.07《黑影王國歷險記2》＠臺北市親子劇場　合作：刺點創作工坊</p>
+    <p>▲ 2024.08.18《屬於我的童趣時光》親子皮影DIY ＠昇恆昌內湖旗艦店</p>
+    <p>▲ 2024.08.17《燈與影的交響宴》親子皮影工作坊「世界偶遇彰化-臺美戲偶聯展」＠彰化縣美術館</p>
+    <p>▲ 2024.08.04《手作歡樂坊-皮影DIY》閱讀同樂會＠西湖圖書館</p>
+    <p>▲ 2024.07.30《傳奇皮影營隊》＠維多利亞文教事業機構苗栗學院</p>
+    <p>▲ 2024.07.13《牛皮紋飾雕刻工作坊》＠高雄市皮影戲館　指導：高雄市立歷史博物館</p>
+    <p>▲ 2024.06.30《小皮影大世界》國際教育推廣皮影戲劇工作坊 ＠馬來西亞吉隆坡、邦咯島</p>
+    <p>▲ 2024.07.13《影偶遊洄瀾》花蓮玩藝列車 ＠鳳仁國小、光復公所會議室　指導：花蓮縣文化局</p>
+    <p>▲ 2024.06.22《泰雅射日傳說》原民皮影戲劇展演 ＠龍山文創基地展演廳</p>
+    <p>▲ 2024.06.01《皮影之夜》文化就在巷子裡-社區藝術巡禮＠萬華區頂碩里</p>
+    <p>▲ 2024.05.07 游於藝《空間任意門》光影列車校園巡演（5/7-6/7 12校）　指導：台中市教育局、廣達文教基金會、謝婉妮老師</p>
+    <p>▲ 2024.04.30《幻影東方。希望之光》Oriental Illusions 鋼琴皮影音樂會 ＠兩廳院國家音樂廳　合作：音樂家謝世嫻老師</p>
+    <p>▲ 2024.04.04《兒童龍來玩》童玩+皮影親子工作坊（4/4-4/5 四場次）＠影子傳奇皮影文化館</p>
+    <p>▲ 2024.03.30《皮影戲本土語言交織之旅》桃園市立圖書館 ＠龜山幸福國小</p>
+    <p>▲ 2024.03.07《光影說戲：舞動皮影》歡慶誠品35周年 ＠誠品新店生活</p>
+    <p>▲ 2024.03.09《一日小小操偶師》皮影戲體驗工作坊 ＠台北市客家文化主題公園春慶新丁新枝（兩場次）</p>
+    <p>▲ 2024.01.20《遊龍幻影》新春親子工作坊 ＠影子傳奇皮影文化館</p>
+    <p>▲ 2023.11.19《海羊》皮影戲劇演出 ＠龍山文創基地</p>
+    <p>▲ 2023.10.20《巷弄看皮影》文化就在巷子裡-社區藝術巡禮＠台北市新壽公園</p>
+    <p>▲ 2023.10.07《爬爬玩偶戲》爬蟲主題偶戲藝術體驗活動＠影子傳奇龍山館</p>
+    <p>▲ 2023.09.23《影･響台灣 金馬60》金馬獎電影音樂會 擔任開場表演「江湖俠影皮影戲」＠兩廳院藝文廣場　指導：中華文化總會</p>
+    <p>▲ 2023.09.09 第二屆《做伙來做皮猴戲尪仔》傳統皮影戲偶體驗課程 ＠影子傳奇皮影文化館</p>
+    <p>▲ 2023.08.22《玩皮總動員》藝術營隊第二梯＠影子傳奇皮影文化館</p>
+    <p>▲ 2023.08.22《天光日．影》小小皮影操偶師體驗工作坊　指導：桃園光影文化館</p>
+    <p>▲ 2023.08.03《艋舺光影聚落》皮影親子工作坊（8/5-8/20 八場次）＠影子傳奇皮影文化館</p>
+    <p>▲ 2023.07.28《本土文化營隊》（7/28-8/9 三場次）＠台北市鄉土教育中心　指導：台北市鄉土教育中心</p>
+    <p>▲ 2023.07.24《玩皮總動員》藝術營隊第一梯 ＠影子傳奇教育館</p>
+    <p>▲ 2023.07.22《艋舺光影聚落》皮影親子工作坊（7/22-7/30 五場次）＠影子傳奇皮影文化館</p>
+    <p>▲ 2023.07.19《海外民俗文化種子教師回國培訓》　指導：僑委會、台北藝術大學</p>
+    <p>▲ 2023.07.15《影子傳奇玩皮影》花蓮玩藝列車 ＠玉里中正堂、壽豐活動中心　指導：花蓮縣文化局</p>
+    <p>▲ 2023.07.08《黑影王國歷險記2》台北市兒童藝術節 ＠臺北表演藝術中心球劇場　合作：刺點創作工坊</p>
+    <p>▲ 2023.05.13《茶影戲看皮影聽故事》親子工作坊 ＠新北市坪林茶業博物館（5/13-7/29 四場）　指導：新北市坪林茶業博物館</p>
+    <p>▲ 2023.05.02 游於藝《生活畫市集：巫婆婆嘻遊記》光影列車校園巡演（5/2-6/2 12校）　指導：台中市教育局、廣達文教基金會、謝婉妮老師</p>
+    <p>▲ 2023.05.07 <strong>《影子傳奇皮影文化館》『艋舺光影聚落』開幕</strong> ＠龍山文創基地</p>
+    <p>▲ 2023.04.22《偶藝籽樂園-假日演出》工作坊 x 世界地球日《海羊》戲劇演出 ＠高雄市皮影戲館</p>
+    <p>▲ 2023.03.30《看皮影聽故事》台北市校園皮影推廣計畫（3/30-9/4 8校）</p>
+    <p>▲ 2023.03.18《看見藝術力-文化體驗教育展》論壇＆Showcase ＠台北市華山文創園區　指導：文化部、教育部、台北藝術大學</p>
+    <p>▲ 2023.02.19《一日小小操偶師》皮影戲體驗工作坊 ＠台北市客家文化主題公園春慶新丁新枝（兩場次）</p>
+    <p>▲ 2022.12.11 愛護《海羊》親子皮影戲劇演出 ＠艋舺龍山文創基地（兩場次）</p>
+    <p>▲ 2022.11.20《影子傳奇 Legend of Shadows》秋冬加演場親子皮影戲劇演出 ＠台北偶戲館（兩場次）</p>
+    <p>▲ 2022.10.22《古樹王的遺言》皮影戲線上演出 ＠北藝中心2022臺北藝穗節「飛行船線上創藝─衛星計畫」　合作：凹凸之外</p>
+    <p>▲ 2022.09.25【做伙來做皮猴戲尪仔】皮影戲製作體驗課程 ＠台北偶戲館　合作：林祐平老師</p>
+    <p>▲ 2022.09.07【111年文化體驗教育計畫】「穿越古今 戲說皮影」（9/7-10/17 四校）</p>
+    <p>▲ 2022.09.03《跟著阿嬤去旅行》親子皮影音樂劇演出 ＠新北市藝文中心演藝廳（9/3-9/4 四場次）　合作：刺點創作工坊</p>
+    <p>▲ 2022.08.20【皮影戲工作坊】特展【思念成影】系列活動 ＠台北偶戲館</p>
+    <p>▲ 2022.08.13《海羊》海保署皮影戲劇邀演 ＠台大醫院國際會議中心401廳</p>
+    <p>▲ 2022.08.07《影子傳奇 Legend of Shadows》親子皮影戲劇演出 ＠大稻埕戲苑（兩場次）</p>
+    <p>▲ 2022.08.05《跟著阿嬤去旅行》新北兒童藝術節 ＠新北市民廣場　合作：刺點創作工坊</p>
+    <p>▲ 2022.07.15【戲說皮影戲 犁創故事角】111年臺中仁和社區國際志工營隊 ＠台中</p>
+    <p>▲ 2022.06.25【雄市皮影戲館導覽員培訓】＠高雄皮影館</p>
+    <p>▲ 2022.03.27【小影子・大偶館】皮影親子工作坊 ＠台北偶戲館</p>
+    <p>▲ 臺中同盟游於藝計畫《遇見大未來明天會更好》校園巡演列車在臺中！（2/21-9/30 十二場次）</p>
+    <p>▲ 獲選【臺北市111年文化就在巷子裡-社區藝術巡禮】演出團隊。（演出日期2022.04.24 ＠北市大安區光信公園）</p>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+    <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+    <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+    <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+    <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+    <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+    <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+  </nav>
+  <div style="margin-top:8px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  zh:{ page_sub:'NEWS', page_title:'Ｎｅｗｓ 活動速報', record_sub:'RECORD', record_title:'劇團精彩紀錄🎞️',
+    event_photo_caption:'活動宣傳圖<br>（圖片待補）',
+    event1_title:'【燈影神話台北-艋舺光影行動】皮影親子工作坊',
+    event1_desc:'讓皮影戲開啟你人生的「戲胞」！ ༄聽故事 × 看戲劇 × 動手做༄ 媽祖主題故事，豐富有趣的皮影體驗活動，不僅增進親子感情，更是認識文化與開拓藝術視野的最佳途徑。',
+    event1_time:'<strong>【活動時間】</strong><br>7/12（日）14:00～16:30｜7/26（日）14:00～16:30<br>8/22（六）14:00～16:30｜8/23（日）14:00～16:30',
+    event1_audience:'<strong>【活動報名對象】</strong>建議3-10歲以上兒童參與，活動中可親子共做，一同創作專屬皮影戲偶喔！',
+    event1_place:'<strong>【活動地點】</strong>影子傳奇皮影文化館（龍山寺捷運站連通）',
+    event1_btn:'活動內容&購票去',
+    event2_title:'【泰雅射日傳說】原民皮影親子劇 ✦ 皮影工作坊',
+    event2_desc:'非常抱歉，因風雨停班停課，合作單位無法北上演出，延期至7/19（日），再次感謝大家支持！講述了泰雅族的勇士們為了解決兩個太陽造成的族群生存問題，由族人神鳥「希利克」帶領勇士，踏上了射日的奇幻旅程。',
+    event2_time:'<strong>延期：【活動時間】</strong><br>戲劇演出場次：7/19（日）13:30，免費排隊入場。<br>戲偶DIY體驗：7/19（日）14:30，網路付費報名參加。',
+    event2_audience:'<strong>【活動對象】</strong>全年齡皆可參與，演出活動後可體驗原民樂器，歡迎親子參與！',
+    event2_place:'<strong>【活動地點】</strong>臺北市龍山文創基地－多功能展演廳<br>指導單位：臺北市政府文化局｜主辦單位：影子傳奇劇團｜演出單位：新竹縣大肚國小皮影隊'
+  },
+  en:{ page_sub:'NEWS', page_title:'News &amp; Updates', record_sub:'RECORD', record_title:'Highlights 🎞️',
+    event_photo_caption:'Event poster<br>(image coming soon)',
+    event1_title:'Family Shadow Puppet Workshop — "Lantern Legends Taipei: Bangka Light &amp; Shadow"',
+    event1_desc:'Let shadow puppetry awaken your inner storyteller! A Mazu-themed story, storytelling, live performance and hands-on making combined into one rich family experience.',
+    event1_time:'<strong>Dates</strong><br>Jul 12 (Sun) 14:00&ndash;16:30 | Jul 26 (Sun) 14:00&ndash;16:30<br>Aug 22 (Sat) 14:00&ndash;16:30 | Aug 23 (Sun) 14:00&ndash;16:30',
+    event1_audience:'<strong>Who&rsquo;s it for</strong> Recommended for children aged 3&ndash;10 and up; parents and children can make a puppet together.',
+    event1_place:'<strong>Venue</strong> Shadow Legends Culture House (connected to Longshan Temple MRT Station)',
+    event1_btn:'Details &amp; Tickets',
+    event2_title:'Atayal Sun-Shooting Legend — Indigenous Family Shadow Play &amp; Workshop',
+    event2_desc:'Due to severe weather this event has been postponed to Jul 19 (Sun) &mdash; thank you for your patience. The story follows Atayal warriors on a fantastical journey to shoot down one of two suns, guided by the sacred bird Silek.',
+    event2_time:'<strong>New date</strong><br>Performance: Jul 19 (Sun) 13:30, free seating.<br>Puppet-making workshop: Jul 19 (Sun) 14:30, paid registration online.',
+    event2_audience:'<strong>Who&rsquo;s it for</strong> All ages welcome; try indigenous instruments after the show.',
+    event2_place:'<strong>Venue</strong> Longshan Cultural Base, Taipei &mdash; Multi-function Hall<br>Supervised by Taipei City Department of Cultural Affairs | Organised by Shadow Legends Drama Group | Performed by Dadu Elementary School Shadow Puppet Team, Hsinchu'
+  },
+  ja:{ page_sub:'NEWS', page_title:'お知らせ', record_sub:'RECORD', record_title:'活動記録 🎞️',
+    event_photo_caption:'イベント告知画像<br>（画像準備中）',
+    event1_title:'【灯影神話台北・艋舺ライト＆シャドウ】親子影絵ワークショップ',
+    event1_desc:'影絵劇であなたの「表現心」を開花させよう！ 媽祖をテーマにした物語を、聞いて・観て・作って体験する充実のワークショップです。',
+    event1_time:'<strong>【開催日時】</strong><br>7/12（日）14:00〜16:30｜7/26（日）14:00〜16:30<br>8/22（土）14:00〜16:30｜8/23（日）14:00〜16:30',
+    event1_audience:'<strong>【対象】</strong>3〜10歳以上のお子様推奨。親子で一緒に人形制作にご参加いただけます。',
+    event1_place:'<strong>【会場】</strong>影子傳奇皮影文化館（龍山寺駅直結）',
+    event1_btn:'詳細・チケット購入',
+    event2_title:'【タイヤル族 射日伝説】先住民影絵親子劇＋ワークショップ',
+    event2_desc:'悪天候のため延期となり、7/19（日）に開催いたします。ご了承ください。タイヤル族の勇者たちが、聖なる鳥シリックに導かれ、二つの太陽を射る幻想的な旅に出る物語です。',
+    event2_time:'<strong>延期後の日時】</strong><br>公演：7/19（日）13:30、入場無料（先着順）。<br>人形制作体験：7/19（日）14:30、有料事前申込制。',
+    event2_audience:'<strong>【対象】</strong>全年齢対象。公演後は先住民の楽器体験もお楽しみいただけます。',
+    event2_place:'<strong>【会場】</strong>台北市龍山文創基地　多目的ホール<br>指導：台北市文化局｜主催：影子傳奇劇団｜出演：新竹県大肚国民小学校 影絵チーム'
+  },
+  ko:{ page_sub:'NEWS', page_title:'소식', record_sub:'RECORD', record_title:'활동 기록 🎞️',
+    event_photo_caption:'행사 홍보 이미지<br>（이미지 준비 중）',
+    event1_title:'【등영신화 타이베이-멍샤 빛과 그림자 프로젝트】그림자극 가족 워크숍',
+    event1_desc:'그림자극으로 당신 안의 이야기꾼을 깨워보세요! 마조(媽祖) 이야기를 주제로 한 풍성한 체험형 워크숍입니다.',
+    event1_time:'<strong>【일시】</strong><br>7/12(일) 14:00~16:30｜7/26(일) 14:00~16:30<br>8/22(토) 14:00~16:30｜8/23(일) 14:00~16:30',
+    event1_audience:'<strong>【대상】</strong>3~10세 이상 어린이 권장, 부모와 함께 인형을 만들 수 있습니다.',
+    event1_place:'<strong>【장소】</strong>섀도우 레전드 그림자극 문화관 (룽산쓰 역과 연결)',
+    event1_btn:'자세히 보기 &amp; 예매',
+    event2_title:'【아타얄족 해 쏘기 전설】원주민 그림자극 가족극 ✦ 워크숍',
+    event2_desc:'악천후로 인해 7/19(일)로 연기되었습니다. 양해 부탁드립니다. 두 개의 태양 문제를 해결하기 위해 아타얄족 용사들이 신조(神鳥) 실릭의 인도를 받아 떠나는 환상적인 여정을 그립니다.',
+    event2_time:'<strong>연기된 일정</strong><br>공연: 7/19(일) 13:30, 무료 입장(선착순)<br>인형 만들기 체험: 7/19(일) 14:30, 온라인 유료 사전 신청',
+    event2_audience:'<strong>【대상】</strong>전 연령 참여 가능, 공연 후 원주민 악기 체험도 가능합니다.',
+    event2_place:'<strong>【장소】</strong>타이베이시 룽산 문창기지 다목적홀<br>지도: 타이베이시 문화국｜주최: 섀도우 레전드 극단｜출연: 신주현 다두초등학교 그림자극팀'
+  },
+  fr:{ page_sub:'NEWS', page_title:'Actualités', record_sub:'RECORD', record_title:'Temps forts 🎞️',
+    event_photo_caption:'Visuel de l\'événement<br>(image à venir)',
+    event1_title:'Atelier familial d\'ombres chinoises — «&nbsp;Légendes de lumière à Taipei&nbsp;: Bangka&nbsp;»',
+    event1_desc:'Laissez le théâtre d\'ombres réveiller votre âme de conteur&nbsp;! Une histoire autour de Mazu, entre récit, spectacle et création manuelle.',
+    event1_time:'<strong>Dates</strong><br>12/07 (dim.) 14h00&ndash;16h30 | 26/07 (dim.) 14h00&ndash;16h30<br>22/08 (sam.) 14h00&ndash;16h30 | 23/08 (dim.) 14h00&ndash;16h30',
+    event1_audience:'<strong>Public</strong> Conseillé pour les enfants de 3 à 10 ans et plus ; parents et enfants peuvent fabriquer une marionnette ensemble.',
+    event1_place:'<strong>Lieu</strong> Maison culturelle Shadow Legends (reliée à la station de métro Longshan Temple)',
+    event1_btn:'Détails &amp; billets',
+    event2_title:'Légende Atayal du tir sur le soleil — Théâtre d\'ombres autochtone en famille',
+    event2_desc:'En raison des intempéries, l\'événement est reporté au 19/07 (dim.). Merci de votre compréhension. L\'histoire suit des guerriers Atayal partis, guidés par l\'oiseau sacré Silek, abattre l\'un des deux soleils.',
+    event2_time:'<strong>Nouvelle date</strong><br>Spectacle&nbsp;: 19/07 (dim.) 13h30, entrée libre.<br>Atelier de fabrication&nbsp;: 19/07 (dim.) 14h30, inscription payante en ligne.',
+    event2_audience:'<strong>Public</strong> Tous âges bienvenus ; découverte d\'instruments autochtones après le spectacle.',
+    event2_place:'<strong>Lieu</strong> Base culturelle et créative de Longshan, Taipei &mdash; Salle polyvalente<br>Supervisé par le Département des affaires culturelles de Taipei | Organisé par la troupe Shadow Legends | Interprété par l\'équipe d\'ombres chinoises de l\'école primaire Dadu, Hsinchu'
+  }
+};
+</script>
+<script src="js/i18n.js"></script>
+
+</body>
+</html>

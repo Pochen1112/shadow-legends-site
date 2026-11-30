@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文創品 Product - 影子傳奇劇團</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand">
+        <span class="mark"><img src="images/logo.png" alt="影子傳奇劇團 Logo" onerror="this.style.display='none'"></span>
+        <span data-i18n="brand_name">影子傳奇劇團</span>
+        <small data-i18n="brand_sub">SHADOW LEGENDS DRAMA GROUP</small>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+        <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+        <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+        <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+        <a href="product.html" class="active" data-i18n="nav_product">文創品 Product</a>
+        <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+        <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+      </nav>
+    </div>
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 <span id="langCurrent">中文</span></button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" data-lang="zh">繁體中文</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+        <li><button type="button" data-lang="ja">日本語</button></li>
+        <li><button type="button" data-lang="ko">한국어</button></li>
+        <li><button type="button" data-lang="fr">Français</button></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="sub" data-i18n="page_sub">PRODUCT</div>
+  <h1 data-i18n="page_title">文創品 商品一覽</h1>
+</div>
+
+<section>
+  <!--
+    ================================================================
+    給不熟網頁的同仁：新增／刪除／修改商品，請照這樣做：
+
+    ▸ 新增一個商品：
+      1. 複製「一整個」<div class="product">...</div> 區塊
+         （從 <div class="product"> 開始，到對應的 </div> 結束，
+          直接複製最下面「皮影戲練習台」那一個商品最保險，因為它結構最簡單）
+      2. 貼在 .product-grid 這個容器「裡面」的任何位置都可以
+         （貼在最後一個商品後面最不容易貼錯地方）
+      3. 把複製出來的內容改成新商品的名稱、說明、規格、價格、連結
+      4. 重要！裡面每一個 data-i18n="p9_xxx" 這種標籤都要改名字，
+         例如全部改成 data-i18n="p10_xxx"（數字改成還沒用過的），
+         這是多語言系統用來對照翻譯的名稱，如果沒改、
+         會跟舊商品共用同一份文字，兩邊會互相蓋掉。
+      5. 到本頁最下面 <script> 裡的 window.PAGE_I18N，在 zh 區塊裡
+         比照其他商品的格式，新增一組 p10_title、p10_desc...等對應內容
+         （英日韓法文若暫時無法補齊，可以先只寫中文，網頁會自動
+          在其他語言版本一併顯示中文，不會壞掉，之後再請人補齊即可）
+
+    ▸ 刪除一個商品：
+      整個 <div class="product">...</div> 區塊刪掉即可，
+      PAGE_I18N 裡對應的那組文字（例如 p5_xxx）不刪也沒關係，
+      多留著不會影響網頁顯示。
+
+    ▸ 調整商品順序：
+      把整個 <div class="product">...</div> 剪下貼到想要的位置，
+      商品卡片會照 HTML 裡的順序由上到下顯示。
+
+    ▸ 商品圖片：這頁的圖片是固定的 <div class="img-ph">，
+      不是像「活動劇照」頁那種自動隱藏的清單。有照片時，
+      把 <div class="img-box"><img src="images/product-1.jpg" alt=""></div>
+      換成 <div class="img-box"><img src="images/檔名.jpg" alt=""></div> 即可。
+    ================================================================ -->
+  <div class="product-grid">
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/diy.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p1_title">【皮影戲偶DIY材料盒】</h3>
+        <p data-i18n="p1_desc">皮影是門綜合藝術，手作戲偶，體驗製作偶戲的樂趣，透過影窗，演出內心的小劇場，實踐「做中學，學中做」的美感教育意義，是了解皮影文化與開拓藝術視野的最佳途徑。多功能戲盒不僅可演出皮影戲，還可以演出手影戲喔！</p>
+        <p class="spec" data-i18n="p1_spec1">★商品內容★ 任選2隻戲偶、操作桿兩組、釘釦兩組、油性麥克筆一套、LED燈光組<br>
+        ★戲盒外包裝★ 45cm × 45cm　★戲偶大小★ 約26-33cm<br>
+        ◆使用方法◆ 內附教學說明書及影片QR-Code</p>
+        <p class="price" data-i18n="p1_price">定價 1600元　推廣優惠價 1280元（運費另計，可預約自取）</p>
+        <p class="spec" data-i18n="p1_spec2">「機智的小羊」系列角色：羊小寶、羊大寶、羊媽媽、大野狼 — 適合對象：不分年紀，初次接觸皮影戲的最合適喔<br>
+        「西遊記」系列角色：孫悟空、豬八戒、牛魔王、鐵扇公主 — 適合對象：不分年紀，屬於進階戲偶，具有挑戰性喔</p>
+        <p class="spec" data-i18n="p1_note">※10歲以下兒童建議家長陪同手作</p>
+        <a class="btn" href="https://line.me/ti/p/BS_IU2oWii" target="_blank" rel="noopener" data-i18n="btn_line">加Line訂購去</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/蛇.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p2_title">【蛇戲偶DIY材料包】</h3>
+        <p data-i18n="p2_desc">蛇年特別戲偶，親子們手作戲偶，體驗製作皮影戲的樂趣。</p>
+        <p class="spec" data-i18n="p2_spec1">★商品內容★ 戲偶一隻、操作桿一組、釘釦一組　★戲偶大小★ 約36cm<br>
+        ◆使用方法◆ 內附教學說明書及影片QR-Code</p>
+        <p class="price" data-i18n="p2_price">售價 300元（運費另計，可預約自取）</p>
+        <p class="spec" data-i18n="p2_note">※需自備油性麥克筆　※8歲以下兒童建議家長陪同手作</p>
+        <a class="btn" href="https://line.me/ti/p/BS_IU2oWii" target="_blank" rel="noopener" data-i18n="btn_line">加Line訂購去</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/龍.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p3_title">【龍戲偶DIY材料包】</h3>
+        <p data-i18n="p3_desc">吉祥龍戲偶，親子們手作戲偶，體驗製作皮影戲的樂趣。</p>
+        <p class="spec" data-i18n="p3_spec1">★商品內容★ 戲偶一隻、操作桿一組、釘釦一組　★戲偶大小★ 約36cm<br>
+        ◆使用方法◆ 內附教學說明書及影片QR-Code</p>
+        <p class="price" data-i18n="p3_price">售價 300元（運費另計，可預約自取）</p>
+        <p class="spec" data-i18n="p3_note">※需自備油性麥克筆　※8歲以下兒童建議家長陪同手作</p>
+        <a class="btn" href="https://line.me/ti/p/BS_IU2oWii" target="_blank" rel="noopener" data-i18n="btn_line">加Line訂購去</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/棍子.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p4_title">【戲偶操作桿】</h3>
+        <p data-i18n="p4_desc">表演戲偶專用皮影戲偶DIY材料。榮獲國家專利，戲偶裝桿，即可表演，適用於紙偶、膠片偶、牛皮偶。</p>
+        <p class="spec" data-i18n="p4_spec">◆使用方法◆ 勾在戲偶頭部及說話手部上　★商品內容★ 2支/組　☆尺寸☆ 30cm</p>
+        <p class="price" data-i18n="p4_price">售價 40元</p>
+        <a class="btn" href="https://line.me/ti/p/BS_IU2oWii" target="_blank" rel="noopener" data-i18n="btn_line">加Line訂購去</a>
+        <a class="btn-outline" style="margin-left:10px;" href="https://youtu.be/7otPG1q2vEw" target="_blank" rel="noopener" data-i18n="btn_tutorial">教學使用</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/釘扣.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p5_title">【組合釘釦】戲偶關節組合</h3>
+        <p data-i18n="p5_desc">表演戲偶專用皮影戲偶DIY材料，戲偶關節組合。</p>
+        <p class="spec" data-i18n="p5_spec">◆使用方法◆ 直接拆下，扣上戲偶關節，多餘剪掉，用焊槍或打火機熔化更為牢固。<br>
+        ★商品內容★ 8付/組　☆材質☆ 塑膠</p>
+        <p class="price" data-i18n="p5_price">售價 30元</p>
+        <a class="btn" href="https://line.me/ti/p/BS_IU2oWii" target="_blank" rel="noopener" data-i18n="btn_line">加Line訂購去</a>
+        <a class="btn-outline" style="margin-left:10px;" href="https://youtu.be/OPVy2J7oYvo" target="_blank" rel="noopener" data-i18n="btn_tutorial">教學使用</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/特製塑膠片.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p6_title">【特製透明片】自製彩繪戲偶用</h3>
+        <p data-i18n="p6_desc">表演戲偶專用皮影戲偶DIY材料，特製透明片，自製彩繪戲偶用，特殊厚度非投影片。</p>
+        <p class="spec" data-i18n="p6_spec">◆使用方法◆ 自行設計戲偶樣式，使用油性麥克筆或奇異筆上色（環保奇異筆不建議）。<br>
+        ▲戲偶設計→分解部位→彩繪透明片→剪裁→打孔→組裝<br>
+        ★商品內容★ 每片　☆尺寸☆ 38×29cm，大於B4的size　☆材質☆ 塑膠</p>
+        <p class="price" data-i18n="p6_price">售價 30元</p>
+        <a class="btn" href="https://line.me/ti/p/BS_IU2oWii" target="_blank" rel="noopener" data-i18n="btn_line">加Line訂購去</a>
+        <a class="btn-outline" style="margin-left:10px;" href="https://youtu.be/XbHyi9xPp9I" target="_blank" rel="noopener" data-i18n="btn_tutorial">教學使用</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/自製戲偶材料包.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p7_title">【自製戲偶材料包】皮影戲偶DIY材料</h3>
+        <p data-i18n="p7_desc">表演戲偶專用皮影戲偶DIY材料，製作專屬戲偶。</p>
+        <p class="spec" data-i18n="p7_spec">★商品內容★ 一片透明片、一組組合釘釦、一組戲偶操作桿　☆材質☆ 塑膠</p>
+        <p class="price" data-i18n="p7_price">售價 100元</p>
+        <a class="btn" href="https://line.me/ti/p/BS_IU2oWii" target="_blank" rel="noopener" data-i18n="btn_line">加Line訂購去</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/迷你戲台.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p8_title">【迷你皮影小戲台】</h3>
+        <p data-i18n="p8_desc">微型表演藝術，適用於上課教學，體驗認識皮影戲。</p>
+        <p class="spec" data-i18n="p8_spec">★商品內容★ 戲台一座、兩隻戲偶（4選2；孫悟空、牛魔王、李哪吒、鐵扇公主任選）<br>
+        ☆材質☆ 紙材、塑膠　☆尺寸☆ 長20 × 寬4.5 × 高17cm</p>
+        <p class="price" data-i18n="p8_price">售價 450元</p>
+        <p class="spec" data-i18n="p8_note">特殊商品無現貨需預訂</p>
+        <a class="btn" href="https://shopee.tw/product/11475452/9503416545/" target="_blank" rel="noopener" data-i18n="btn_shopee">訂購去</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="img-box"><img src="images/文創商品/練習台.jpg" alt=""></div>
+      <div>
+        <h3 data-i18n="p9_title">【皮影戲練習台】</h3>
+        <p data-i18n="p9_desc">皮影戲練習台，適用於上課教學、學校社團練習展演、教育機構團體說故事。</p>
+        <p class="spec" data-i18n="p9_spec">★內容★ 戲台一座、LED燈座含燈管、影窗布、電源控制<br>
+        ☆材質☆ 不鏽鋼　☆影窗尺寸☆ 長155 × 寬85cm</p>
+        <a class="btn" href="http://m.me/pecstory1989" target="_blank" rel="noopener" data-i18n="btn_ask">詢問聯繫</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+    <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+    <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+    <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+    <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+    <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+    <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+  </nav>
+  <div style="margin-top:8px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  zh:{ page_sub:'PRODUCT', page_title:'文創品 商品一覽', ph:'圖片待補',
+    btn_line:'加Line訂購去', btn_tutorial:'教學使用', btn_shopee:'訂購去', btn_ask:'詢問聯繫',
+    p1_title:'【皮影戲偶DIY材料盒】',
+    p1_desc:'皮影是門綜合藝術，手作戲偶，體驗製作偶戲的樂趣，透過影窗，演出內心的小劇場，實踐「做中學，學中做」的美感教育意義，是了解皮影文化與開拓藝術視野的最佳途徑。多功能戲盒不僅可演出皮影戲，還可以演出手影戲喔！',
+    p1_spec1:'★商品內容★ 任選2隻戲偶、操作桿兩組、釘釦兩組、油性麥克筆一套、LED燈光組<br>★戲盒外包裝★ 45cm × 45cm　★戲偶大小★ 約26-33cm<br>◆使用方法◆ 內附教學說明書及影片QR-Code',
+    p1_price:'定價 1600元　推廣優惠價 1280元（運費另計，可預約自取）',
+    p1_spec2:'「機智的小羊」系列角色：羊小寶、羊大寶、羊媽媽、大野狼 — 適合對象：不分年紀，初次接觸皮影戲的最合適喔<br>「西遊記」系列角色：孫悟空、豬八戒、牛魔王、鐵扇公主 — 適合對象：不分年紀，屬於進階戲偶，具有挑戰性喔',
+    p1_note:'※10歲以下兒童建議家長陪同手作',
+    p2_title:'【蛇戲偶DIY材料包】', p2_desc:'蛇年特別戲偶，親子們手作戲偶，體驗製作皮影戲的樂趣。',
+    p2_spec1:'★商品內容★ 戲偶一隻、操作桿一組、釘釦一組　★戲偶大小★ 約36cm<br>◆使用方法◆ 內附教學說明書及影片QR-Code',
+    p2_price:'售價 300元（運費另計，可預約自取）', p2_note:'※需自備油性麥克筆　※8歲以下兒童建議家長陪同手作',
+    p3_title:'【龍戲偶DIY材料包】', p3_desc:'吉祥龍戲偶，親子們手作戲偶，體驗製作皮影戲的樂趣。',
+    p3_spec1:'★商品內容★ 戲偶一隻、操作桿一組、釘釦一組　★戲偶大小★ 約36cm<br>◆使用方法◆ 內附教學說明書及影片QR-Code',
+    p3_price:'售價 300元（運費另計，可預約自取）', p3_note:'※需自備油性麥克筆　※8歲以下兒童建議家長陪同手作',
+    p4_title:'【戲偶操作桿】', p4_desc:'表演戲偶專用皮影戲偶DIY材料。榮獲國家專利，戲偶裝桿，即可表演，適用於紙偶、膠片偶、牛皮偶。',
+    p4_spec:'◆使用方法◆ 勾在戲偶頭部及說話手部上　★商品內容★ 2支/組　☆尺寸☆ 30cm', p4_price:'售價 40元',
+    p5_title:'【組合釘釦】戲偶關節組合', p5_desc:'表演戲偶專用皮影戲偶DIY材料，戲偶關節組合。',
+    p5_spec:'◆使用方法◆ 直接拆下，扣上戲偶關節，多餘剪掉，用焊槍或打火機熔化更為牢固。<br>★商品內容★ 8付/組　☆材質☆ 塑膠', p5_price:'售價 30元',
+    p6_title:'【特製透明片】自製彩繪戲偶用', p6_desc:'表演戲偶專用皮影戲偶DIY材料，特製透明片，自製彩繪戲偶用，特殊厚度非投影片。',
+    p6_spec:'◆使用方法◆ 自行設計戲偶樣式，使用油性麥克筆或奇異筆上色（環保奇異筆不建議）。<br>▲戲偶設計→分解部位→彩繪透明片→剪裁→打孔→組裝<br>★商品內容★ 每片　☆尺寸☆ 38×29cm，大於B4的size　☆材質☆ 塑膠', p6_price:'售價 30元',
+    p7_title:'【自製戲偶材料包】皮影戲偶DIY材料', p7_desc:'表演戲偶專用皮影戲偶DIY材料，製作專屬戲偶。',
+    p7_spec:'★商品內容★ 一片透明片、一組組合釘釦、一組戲偶操作桿　☆材質☆ 塑膠', p7_price:'售價 100元',
+    p8_title:'【迷你皮影小戲台】', p8_desc:'微型表演藝術，適用於上課教學，體驗認識皮影戲。',
+    p8_spec:'★商品內容★ 戲台一座、兩隻戲偶（4選2；孫悟空、牛魔王、李哪吒、鐵扇公主任選）<br>☆材質☆ 紙材、塑膠　☆尺寸☆ 長20 × 寬4.5 × 高17cm', p8_price:'售價 450元', p8_note:'特殊商品無現貨需預訂',
+    p9_title:'【皮影戲練習台】', p9_desc:'皮影戲練習台，適用於上課教學、學校社團練習展演、教育機構團體說故事。',
+    p9_spec:'★內容★ 戲台一座、LED燈座含燈管、影窗布、電源控制<br>☆材質☆ 不鏽鋼　☆影窗尺寸☆ 長155 × 寬85cm'
+  },
+  en:{ page_sub:'PRODUCT', page_title:'Shop', ph:'Image coming soon',
+    btn_line:'Order via Line', btn_tutorial:'Watch tutorial', btn_shopee:'Order now', btn_ask:'Ask us',
+    p1_title:'Shadow Puppet DIY Kit',
+    p1_desc:'Shadow puppetry is a multidisciplinary art. Making your own puppet and performing your own little story on the screen embodies &ldquo;learning by doing&rdquo; &mdash; a great way to discover this culture. The multi-function set can also be used for hand-shadow shows!',
+    p1_spec1:'<strong>Includes:</strong> choice of 2 puppets, 2 control rods, 2 fastener sets, oil-based markers, LED light set<br><strong>Box size:</strong> 45&times;45cm &nbsp; <strong>Puppet size:</strong> approx. 26&ndash;33cm<br>Instructions and tutorial QR code included.',
+    p1_price:'List price NT$1,600 &mdash; promo price NT$1,280 (shipping extra; pickup available)',
+    p1_spec2:'&ldquo;Clever Little Lamb&rdquo; set: Lamb, Big Lamb, Mother Sheep, Wolf &mdash; great for all ages, ideal first-timer set.<br>&ldquo;Journey to the West&rdquo; set: Sun Wukong, Zhu Bajie, Bull Demon King, Princess Iron Fan &mdash; more advanced, a fun challenge for any age.',
+    p1_note:'*For children under 10, parental help is recommended.',
+    p2_title:'Snake Puppet DIY Kit', p2_desc:'A special puppet for the Year of the Snake &mdash; make it together as a family.',
+    p2_spec1:'<strong>Includes:</strong> 1 puppet, 1 control rod, 1 fastener set &nbsp; <strong>Size:</strong> approx. 36cm<br>Instructions and tutorial QR code included.',
+    p2_price:'NT$300 (shipping extra; pickup available)', p2_note:'*Requires your own oil-based marker. Parental help recommended for children under 8.',
+    p3_title:'Dragon Puppet DIY Kit', p3_desc:'An auspicious dragon puppet &mdash; make it together as a family.',
+    p3_spec1:'<strong>Includes:</strong> 1 puppet, 1 control rod, 1 fastener set &nbsp; <strong>Size:</strong> approx. 36cm<br>Instructions and tutorial QR code included.',
+    p3_price:'NT$300 (shipping extra; pickup available)', p3_note:'*Requires your own oil-based marker. Parental help recommended for children under 8.',
+    p4_title:'Puppet Control Rod', p4_desc:'Professional-grade, patented control rod for performance puppets &mdash; works with paper, film or leather puppets.',
+    p4_spec:'<strong>Use:</strong> attaches to the puppet&rsquo;s head and speaking hand &nbsp; <strong>Includes:</strong> 2 per set &nbsp; <strong>Length:</strong> 30cm', p4_price:'NT$40',
+    p5_title:'Joint Fasteners', p5_desc:'Professional DIY joint fasteners for performance puppets.',
+    p5_spec:'<strong>Use:</strong> snap onto the puppet joint, trim excess, and melt slightly with a lighter/heat tool for extra durability.<br><strong>Includes:</strong> 8 sets &nbsp; <strong>Material:</strong> plastic', p5_price:'NT$30',
+    p6_title:'Blank Puppet Sheet', p6_desc:'Special thick transparent sheet for hand-painting your own puppet design (not a projector sheet).',
+    p6_spec:'<strong>Use:</strong> design your own puppet, colour with oil-based or permanent markers (eco markers not recommended).<br>Design &rarr; separate parts &rarr; paint &rarr; cut &rarr; punch &rarr; assemble.<br><strong>Size:</strong> 38&times;29cm (larger than B4) &nbsp; <strong>Material:</strong> plastic', p6_price:'NT$30',
+    p7_title:'Complete DIY Puppet Kit', p7_desc:'Everything you need to make your own custom puppet.',
+    p7_spec:'<strong>Includes:</strong> 1 blank sheet, 1 fastener set, 1 control rod &nbsp; <strong>Material:</strong> plastic', p7_price:'NT$100',
+    p8_title:'Mini Shadow Theatre Stage', p8_desc:'A miniature stage, great for classroom teaching and introducing shadow puppetry.',
+    p8_spec:'<strong>Includes:</strong> 1 stage, 2 puppets (choose 2 of 4: Sun Wukong, Bull Demon King, Nezha, Princess Iron Fan)<br><strong>Material:</strong> paper &amp; plastic &nbsp; <strong>Size:</strong> 20 &times; 4.5 &times; 17cm (L&times;W&times;H)', p8_price:'NT$450', p8_note:'Made to order &mdash; no stock on hand.',
+    p9_title:'Practice Shadow Stage', p9_desc:'A practice-grade stage for classrooms, school clubs and organisations running storytelling sessions.',
+    p9_spec:'<strong>Includes:</strong> 1 stage, LED light fixture with tube, screen fabric, power control<br><strong>Material:</strong> stainless steel &nbsp; <strong>Screen size:</strong> 155 &times; 85cm'
+  },
+  ja:{ page_sub:'PRODUCT', page_title:'グッズ一覧', ph:'画像準備中',
+    btn_line:'LINEで注文', btn_tutorial:'使い方動画', btn_shopee:'購入する', btn_ask:'お問い合わせ',
+    p1_title:'【影絵人形DIYキット】',
+    p1_desc:'影絵は総合芸術。自分の手で人形を作り、影窓の中で小さな物語を演じる体験は「作りながら学ぶ」教育的な意義があり、影絵文化を知る最良の入口です。手影芝居にも使える多機能セットです。',
+    p1_spec1:'<strong>内容：</strong>人形2体（選択式）、操作棒2組、留め具2組、油性マーカー一式、LEDライトセット<br><strong>箱サイズ：</strong>45×45cm　<strong>人形サイズ：</strong>約26〜33cm<br>説明書・動画QRコード付き',
+    p1_price:'定価1,600元　特別価格1,280元（送料別、店頭受取可）',
+    p1_spec2:'「機知な子羊」シリーズ：子羊、羊の兄、母羊、狼　－初心者に最適<br>「西遊記」シリーズ：孫悟空、猪八戒、牛魔王、鉄扇公主　－やや上級者向け',
+    p1_note:'※10歳未満のお子様は保護者の付き添いを推奨します',
+    p2_title:'【蛇の影絵人形DIYキット】', p2_desc:'巳年限定の人形。親子で一緒に作る影絵体験。',
+    p2_spec1:'<strong>内容：</strong>人形1体、操作棒1組、留め具1組　<strong>サイズ：</strong>約36cm<br>説明書・動画QRコード付き',
+    p2_price:'300元（送料別、店頭受取可）', p2_note:'※油性マーカーは別途ご用意ください　※8歳未満は保護者同伴推奨',
+    p3_title:'【龍の影絵人形DIYキット】', p3_desc:'縁起の良い龍の人形。親子で一緒に作る影絵体験。',
+    p3_spec1:'<strong>内容：</strong>人形1体、操作棒1組、留め具1組　<strong>サイズ：</strong>約36cm<br>説明書・動画QRコード付き',
+    p3_price:'300元（送料別、店頭受取可）', p3_note:'※油性マーカーは別途ご用意ください　※8歳未満は保護者同伴推奨',
+    p4_title:'【操作棒】', p4_desc:'公演用影絵人形専用DIY部材。特許取得済み。紙製・フィルム製・牛皮製いずれの人形にも対応。',
+    p4_spec:'<strong>使い方：</strong>人形の頭部と話す手にひっかける　<strong>内容：</strong>2本/組　<strong>サイズ：</strong>30cm', p4_price:'40元',
+    p5_title:'【関節留め具セット】', p5_desc:'公演用影絵人形専用DIY部材、関節の接合パーツ。',
+    p5_spec:'<strong>使い方：</strong>外して人形の関節にはめ、余分をカットし、ライターなどで軽く溶かすとより丈夫に。<br><strong>内容：</strong>8組　<strong>材質：</strong>プラスチック', p5_price:'30元',
+    p6_title:'【特製透明シート】自作彩色人形用', p6_desc:'公演用影絵人形専用DIY部材。厚みのある特製透明シート（OHPシートではありません）。',
+    p6_spec:'<strong>使い方：</strong>好きなデザインを描き、油性マーカーやパーマネントマーカーで着色（エコマーカーは非推奨）。<br>デザイン→パーツ分解→彩色→裁断→穴あけ→組み立て<br><strong>サイズ：</strong>38×29cm（B4より大）　<strong>材質：</strong>プラスチック', p6_price:'30元',
+    p7_title:'【自作人形材料セット】', p7_desc:'公演用影絵人形専用DIY部材、オリジナル人形が作れます。',
+    p7_spec:'<strong>内容：</strong>透明シート1枚、留め具1組、操作棒1組　<strong>材質：</strong>プラスチック', p7_price:'100元',
+    p8_title:'【ミニ影絵舞台】', p8_desc:'小型の舞台。授業や影絵入門体験に最適です。',
+    p8_spec:'<strong>内容：</strong>舞台1台、人形2体（孫悟空・牛魔王・哪吒・鉄扇公主から2体選択）<br><strong>材質：</strong>紙・プラスチック　<strong>サイズ：</strong>幅20×奥行4.5×高さ17cm', p8_price:'450元', p8_note:'受注生産のため在庫なし',
+    p9_title:'【練習用影絵舞台】', p9_desc:'授業や学校の部活動練習、団体でのストーリーテリングに適した練習用舞台です。',
+    p9_spec:'<strong>内容：</strong>舞台1台、LED照明（管付き）、スクリーン布、電源コントローラー<br><strong>材質：</strong>ステンレス　<strong>スクリーンサイズ：</strong>幅155×高さ85cm'
+  },
+  ko:{ page_sub:'PRODUCT', page_title:'상품 목록', ph:'이미지 준비 중',
+    btn_line:'라인으로 주문', btn_tutorial:'사용법 영상', btn_shopee:'주문하기', btn_ask:'문의하기',
+    p1_title:'【그림자 인형 DIY 키트】',
+    p1_desc:'그림자극은 종합 예술입니다. 직접 인형을 만들고 스크린 위에서 나만의 이야기를 연출하며 &#39;만들면서 배우는&#39; 체험을 할 수 있는, 그림자극 문화를 알아가는 최고의 방법입니다. 손 그림자극으로도 활용 가능한 다기능 세트입니다.',
+    p1_spec1:'<strong>구성:</strong> 인형 2개(선택), 조작봉 2세트, 고정 부품 2세트, 유성 마커 세트, LED 조명 세트<br><strong>박스 크기:</strong> 45×45cm　<strong>인형 크기:</strong> 약 26~33cm<br>사용설명서 및 영상 QR코드 포함',
+    p1_price:'정가 1,600원(대만달러)　프로모션가 1,280원（배송비 별도, 방문 수령 가능）',
+    p1_spec2:'&#39;지혜로운 아기 양&#39; 시리즈: 아기양, 큰 양, 엄마 양, 늑대 － 처음 접하는 분께 적합<br>&#39;서유기&#39; 시리즈: 손오공, 저팔계, 우마왕, 철선공주 － 약간 상급자용',
+    p1_note:'※10세 미만 어린이는 보호자 동반 권장',
+    p2_title:'【뱀 그림자 인형 DIY 키트】', p2_desc:'뱀띠 해 기념 특별 인형, 가족이 함께 만드는 그림자극 체험.',
+    p2_spec1:'<strong>구성:</strong> 인형 1개, 조작봉 1세트, 고정 부품 1세트　<strong>크기:</strong> 약 36cm<br>사용설명서 및 영상 QR코드 포함',
+    p2_price:'300원(대만달러)（배송비 별도, 방문 수령 가능）', p2_note:'※유성 마커 별도 준비 필요　※8세 미만은 보호자 동반 권장',
+    p3_title:'【용 그림자 인형 DIY 키트】', p3_desc:'상서로운 용 인형, 가족이 함께 만드는 그림자극 체험.',
+    p3_spec1:'<strong>구성:</strong> 인형 1개, 조작봉 1세트, 고정 부품 1세트　<strong>크기:</strong> 약 36cm<br>사용설명서 및 영상 QR코드 포함',
+    p3_price:'300원(대만달러)（배송비 별도, 방문 수령 가능）', p3_note:'※유성 마커 별도 준비 필요　※8세 미만은 보호자 동반 권장',
+    p4_title:'【인형 조작봉】', p4_desc:'공연용 그림자 인형 전용 DIY 부품. 특허 취득. 종이 인형, 필름 인형, 가죽 인형 모두 사용 가능.',
+    p4_spec:'<strong>사용법:</strong> 인형의 머리와 말하는 손 부분에 걸어 사용　<strong>구성:</strong> 2개/세트　<strong>크기:</strong> 30cm', p4_price:'40원(대만달러)',
+    p5_title:'【관절 고정 부품 세트】', p5_desc:'공연용 그림자 인형 전용 DIY 부품, 관절 결합용.',
+    p5_spec:'<strong>사용법:</strong> 분리하여 인형 관절에 끼운 뒤 남는 부분을 자르고, 라이터 등으로 살짝 녹이면 더 견고해집니다.<br><strong>구성:</strong> 8세트　<strong>재질:</strong> 플라스틱', p5_price:'30원(대만달러)',
+    p6_title:'【특수 투명 시트】직접 채색용', p6_desc:'공연용 그림자 인형 전용 DIY 부품, 두꺼운 특수 투명 시트（OHP 필름 아님）.',
+    p6_spec:'<strong>사용법:</strong> 원하는 디자인을 그린 뒤 유성 마커나 페인트 마커로 채색（친환경 마커는 비권장）.<br>디자인→부위 분해→채색→재단→구멍 뚫기→조립<br><strong>크기:</strong> 38×29cm（B4보다 큼）　<strong>재질:</strong> 플라스틱', p6_price:'30원(대만달러)',
+    p7_title:'【자작 인형 재료 세트】', p7_desc:'공연용 그림자 인형 전용 DIY 부품, 나만의 인형 제작 가능.',
+    p7_spec:'<strong>구성:</strong> 투명 시트 1장, 고정 부품 1세트, 조작봉 1세트　<strong>재질:</strong> 플라스틱', p7_price:'100원(대만달러)',
+    p8_title:'【미니 그림자극 무대】', p8_desc:'소형 무대, 수업 및 그림자극 입문 체험에 적합.',
+    p8_spec:'<strong>구성:</strong> 무대 1개, 인형 2개（손오공·우마왕·나타·철선공주 중 2개 선택）<br><strong>재질:</strong> 종이, 플라스틱　<strong>크기:</strong> 가로 20×세로 4.5×높이 17cm', p8_price:'450원(대만달러)', p8_note:'주문 제작 상품으로 재고 없음',
+    p9_title:'【그림자극 연습용 무대】', p9_desc:'수업, 학교 동아리 연습, 단체 스토리텔링에 적합한 연습용 무대.',
+    p9_spec:'<strong>구성:</strong> 무대 1개, LED 조명（튜브 포함）, 스크린 천, 전원 컨트롤러<br><strong>재질:</strong> 스테인리스　<strong>스크린 크기:</strong> 가로 155×세로 85cm'
+  },
+  fr:{ page_sub:'PRODUCT', page_title:'Boutique', ph:'Image à venir',
+    btn_line:'Commander via Line', btn_tutorial:'Voir le tutoriel', btn_shopee:'Commander', btn_ask:'Nous contacter',
+    p1_title:'Kit DIY de marionnette d\'ombres',
+    p1_desc:'Le théâtre d\'ombres est un art multidisciplinaire. Fabriquer sa propre marionnette et jouer sa propre histoire sur l\'écran incarne l\'apprentissage par la pratique &mdash; une excellente porte d\'entrée vers cette culture. Ce kit multifonction permet aussi de faire du théâtre d\'ombres avec les mains&nbsp;!',
+    p1_spec1:'<strong>Contenu&nbsp;:</strong> 2 marionnettes au choix, 2 tiges de manipulation, 2 jeux d\'attaches, feutres indélébiles, kit d\'éclairage LED<br><strong>Boîte&nbsp;:</strong> 45×45cm &nbsp; <strong>Marionnettes&nbsp;:</strong> environ 26 à 33cm<br>Notice et tutoriel vidéo (QR code) inclus.',
+    p1_price:'Prix indicatif 1&nbsp;600&nbsp;NTD &mdash; prix promo 1&nbsp;280&nbsp;NTD (livraison en sus, retrait possible)',
+    p1_spec2:'Série «&nbsp;Le petit agneau malin&nbsp;»&nbsp;: agneau, grand agneau, mère brebis, loup &mdash; idéal pour tous les âges, parfait pour débuter.<br>Série «&nbsp;La Pérégrination vers l\'Ouest&nbsp;»&nbsp;: Sun Wukong, Zhu Bajie, le Roi Taureau Démon, la Princesse à l\'Éventail de Fer &mdash; plus avancé, pour tous les âges.',
+    p1_note:'*Accompagnement d\'un adulte conseillé pour les enfants de moins de 10 ans.',
+    p2_title:'Kit DIY marionnette Serpent', p2_desc:'Une marionnette spéciale pour l\'année du Serpent &mdash; à fabriquer en famille.',
+    p2_spec1:'<strong>Contenu&nbsp;:</strong> 1 marionnette, 1 tige, 1 jeu d\'attaches &nbsp; <strong>Taille&nbsp;:</strong> environ 36cm<br>Notice et tutoriel vidéo inclus.',
+    p2_price:'300&nbsp;NTD (livraison en sus, retrait possible)', p2_note:'*Feutre indélébile non fourni. Accompagnement conseillé pour les moins de 8 ans.',
+    p3_title:'Kit DIY marionnette Dragon', p3_desc:'Une marionnette Dragon porte-bonheur &mdash; à fabriquer en famille.',
+    p3_spec1:'<strong>Contenu&nbsp;:</strong> 1 marionnette, 1 tige, 1 jeu d\'attaches &nbsp; <strong>Taille&nbsp;:</strong> environ 36cm<br>Notice et tutoriel vidéo inclus.',
+    p3_price:'300&nbsp;NTD (livraison en sus, retrait possible)', p3_note:'*Feutre indélébile non fourni. Accompagnement conseillé pour les moins de 8 ans.',
+    p4_title:'Tige de manipulation', p4_desc:'Pièce professionnelle brevetée pour marionnettes de spectacle &mdash; compatible papier, film ou cuir.',
+    p4_spec:'<strong>Usage&nbsp;:</strong> se fixe à la tête et à la main parlante de la marionnette &nbsp; <strong>Contenu&nbsp;:</strong> 2 par lot &nbsp; <strong>Longueur&nbsp;:</strong> 30cm', p4_price:'40&nbsp;NTD',
+    p5_title:'Attaches d\'articulation', p5_desc:'Pièces DIY professionnelles pour les articulations des marionnettes de spectacle.',
+    p5_spec:'<strong>Usage&nbsp;:</strong> détacher, fixer sur l\'articulation, couper l\'excédent puis chauffer légèrement (briquet) pour plus de solidité.<br><strong>Contenu&nbsp;:</strong> 8 jeux &nbsp; <strong>Matière&nbsp;:</strong> plastique', p5_price:'30&nbsp;NTD',
+    p6_title:'Feuille transparente à peindre', p6_desc:'Feuille transparente épaisse spéciale pour créer sa propre marionnette peinte (différente d\'un transparent de rétroprojecteur).',
+    p6_spec:'<strong>Usage&nbsp;:</strong> dessinez votre modèle, colorez au feutre indélébile ou permanent (feutres écologiques déconseillés).<br>Conception &rarr; découpe des pièces &rarr; peinture &rarr; découpe &rarr; perçage &rarr; assemblage<br><strong>Taille&nbsp;:</strong> 38×29cm (plus grand qu\'un B4) &nbsp; <strong>Matière&nbsp;:</strong> plastique', p6_price:'30&nbsp;NTD',
+    p7_title:'Kit complet marionnette DIY', p7_desc:'Tout le nécessaire pour créer votre marionnette personnalisée.',
+    p7_spec:'<strong>Contenu&nbsp;:</strong> 1 feuille transparente, 1 jeu d\'attaches, 1 tige de manipulation &nbsp; <strong>Matière&nbsp;:</strong> plastique', p7_price:'100&nbsp;NTD',
+    p8_title:'Mini théâtre d\'ombres', p8_desc:'Petit théâtre idéal pour l\'enseignement en classe et la découverte du théâtre d\'ombres.',
+    p8_spec:'<strong>Contenu&nbsp;:</strong> 1 théâtre, 2 marionnettes (au choix parmi 4&nbsp;: Sun Wukong, le Roi Taureau Démon, Nezha, la Princesse à l\'Éventail de Fer)<br><strong>Matière&nbsp;:</strong> papier et plastique &nbsp; <strong>Taille&nbsp;:</strong> 20×4,5×17cm (L×l×H)', p8_price:'450&nbsp;NTD', p8_note:'Fabriqué sur commande, pas de stock disponible.',
+    p9_title:'Théâtre d\'ombres d\'entraînement', p9_desc:'Théâtre d\'entraînement pour les cours, clubs scolaires et ateliers de contes en groupe.',
+    p9_spec:'<strong>Contenu&nbsp;:</strong> 1 théâtre, éclairage LED avec tube, écran en tissu, contrôleur d\'alimentation<br><strong>Matière&nbsp;:</strong> acier inoxydable &nbsp; <strong>Taille de l\'écran&nbsp;:</strong> 155×85cm'
+  }
+};
+</script>
+<script src="js/i18n.js"></script>
+
+</body>
+</html>

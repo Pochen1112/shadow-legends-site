@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>校園/團體 預約活動 - 影子傳奇劇團</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand">
+        <span class="mark"><img src="images/logo.png" alt="影子傳奇劇團 Logo" onerror="this.style.display='none'"></span>
+        <span data-i18n="brand_name">影子傳奇劇團</span>
+        <small data-i18n="brand_sub">SHADOW LEGENDS DRAMA GROUP</small>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+        <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+        <a href="booking.html" class="active" data-i18n="nav_booking">校園/團體 預約活動</a>
+        <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+        <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+        <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+        <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+      </nav>
+    </div>
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 <span id="langCurrent">中文</span></button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" data-lang="zh">繁體中文</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+        <li><button type="button" data-lang="ja">日本語</button></li>
+        <li><button type="button" data-lang="ko">한국어</button></li>
+        <li><button type="button" data-lang="fr">Français</button></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="sub" data-i18n="page_sub">BOOKING</div>
+  <h1 data-i18n="page_title">皮影文化體驗活動</h1>
+</div>
+
+<section>
+  <!--
+    ================================================================
+    給不熟網頁的同仁：這頁目前有「兩個方案」（1. 揪團DIY　2. 到校方案）。
+
+    ▸ 要新增第三個方案：
+      複製從這裡開始、到「2. 看皮影聽故事」那個 <h2> 前面為止的「整個區塊」
+      （包含 <h2>、<div class="card">...</div>、<div class="gallery">...</div>
+      這三個部分都要一起複製），貼在你想要的位置，
+      再把裡面的中文字改成新方案的內容即可。
+
+      注意：每個方案裡面的 data-i18n="xxx" 是多語言系統要用的名稱標籤，
+      複製後請把每一個 data-i18n 的值都改成「沒用過的新名稱」
+      （例如 prog1_xxx 全部改成 prog3_xxx），不然會跟其他方案的翻譯打架、
+      互相蓋掉對方的文字。如果你不確定怎麼改多語言的部分，
+      可以先把新方案寫好中文，再請熟悉這個系統的人幫忙補其他語言。
+
+    ▸ 要刪除一個方案：
+      整段（<h2> 到 <div class="gallery">...</div>）刪掉即可。
+
+    ▸ 每個方案下面的小圖 <div class="img-ph small">：
+      這些目前是固定的空白佔位格，不是自動隱藏的清單（跟「活動劇照」頁不同）。
+      如果要放照片，直接把 <div class="img-ph small">...</div>
+      換成 <div class="img-box square"><img src="images/檔名.jpg" alt=""></div>，
+      沒有照片就留著佔位格也沒關係，或整個 <div> 刪掉都可以。
+    ================================================================
+  -->
+  <h2 style="max-width:var(--max-w);margin:0 auto 24px;font-size:1.35rem;" data-i18n="prog1_heading">1. 揪愛玩影戲－皮影戲DIY揪團活動</h2>
+  <div class="card" style="margin-bottom:20px;">
+    <div>
+      <p data-i18n="prog1_intro">歡迎一般民眾團體15人以上、學校班級單位（幼兒園、國小），來製作DIY戲偶，即可預約體驗台灣皮影文化。</p>
+      <p class="meta" data-i18n="prog1_theme"><strong>◽主題：</strong>機智的小羊　適合初次接觸皮影戲活動者，演出羊與狼的故事並製作其戲偶</p>
+      <p class="meta" data-i18n="prog1_place"><strong>◽活動地點：</strong><a href="https://goo.gl/maps/31xPgLSNKmQc7K789" target="_blank" rel="noopener">【影子傳奇皮影文化館】</a>台北市萬華區西園路一段145號B2（龍山文創基地19號展間）～ 歡迎預約場勘</p>
+      <p class="meta" data-i18n="prog1_content"><strong>◽活動內容及時間：</strong>（時間2.5小時）<br>
+      1、話說皮影事－導覽皮影館<br>
+      2、聽偶共出聲－皮影戲短劇欣賞<br>
+      3、戲偶ＤＩＹ－親子同手做戲偶<br>
+      4、招你來扮戲－邀您上台來體驗</p>
+      <p class="meta" data-i18n="prog1_subsidy">㊙️企業補助教育推廣專案：優惠方案適用幼兒園及國民小學，相關使用規範，再請私訊詢問。</p>
+      <p class="meta" data-i18n="prog1_note">＊活動採預約制，請透過ＦＢ粉絲頁「發送訊息」詢問＊</p>
+      <a class="btn" href="http://m.me/pecstory1989" target="_blank" rel="noopener" data-i18n="prog1_btn">火速詢問預約去</a>
+    </div>
+    <div class="img-box"><img src="images/booking-diy.jpg" alt="揪團DIY活動花絮"></div>
+  </div>
+  <div class="gallery" style="margin-bottom:60px;">
+    <div class="img-box"><img src="images/預約活動/揪團小圖1.jpg" alt=""></div>
+    <div class="img-box"><img src="images/預約活動/揪團小圖2.jpg" alt=""></div>
+    <div class="img-box"><img src="images/預約活動/揪團小圖3.jpg" alt=""></div>
+    <div class="img-box"><img src="images/預約活動/揪團小圖4.jpg" alt=""></div>
+  </div>
+
+  <h2 style="max-width:var(--max-w);margin:0 auto 24px;font-size:1.35rem;" data-i18n="prog2_heading">2. 看皮影聽故事－劇團到幼兒園、小學方案</h2>
+  <div class="card" style="margin-bottom:20px;">
+    <div>
+      <p data-i18n="prog2_intro">劇團透過互動式的皮影表演，吸引著孩子們的目光，一邊欣賞一邊認識了皮影藝術！皮影戲是一門綜合藝術，可結合生活、美術、語文、自然等課程。</p>
+      <p class="meta" data-i18n="prog2_flow"><strong>◽活動流程：</strong>皮影戲簡介 → 短劇欣賞 → 上台體驗</p>
+      <p class="meta" data-i18n="prog2_duration"><strong>◽活動時間：</strong>一節課時間</p>
+      <p class="meta" data-i18n="prog2_venue"><strong>◽場地需求：</strong>可遮蔽陽光場地、投影設備、麥克風音響系統</p>
+      <p class="meta" data-i18n="prog2_size"><strong>◽建議人數：</strong>90-110人為最佳欣賞</p>
+      <p class="meta" data-i18n="prog2_note">＊詳細問題，請透過ＦＢ粉絲頁「發送訊息」詢問＊</p>
+      <a class="btn" href="http://m.me/pecstory1989" target="_blank" rel="noopener" data-i18n="prog2_btn">火速詢問去</a>
+    </div>
+    <div class="img-box"><img src="images/booking-school.jpg" alt="校園活動照片"></div>
+  </div>
+  <div class="gallery">
+    <div class="img-box"><img src="images/預約活動/校園小圖1.jpg" alt=""></div>
+    <div class="img-box"><img src="images/預約活動/校園小圖2.jpg" alt=""></div>
+    <div class="img-box"><img src="images/預約活動/校園小圖3.jpg" alt=""></div>
+    <div class="img-box"><img src="images/預約活動/校園小圖4.jpg" alt=""></div>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+    <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+    <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+    <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+    <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+    <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+    <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+  </nav>
+  <div style="margin-top:8px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  zh:{ page_sub:'BOOKING', page_title:'皮影文化體驗活動', gallery_ph:'圖片待補',
+    prog1_heading:'1. 揪愛玩影戲－皮影戲DIY揪團活動',
+    prog1_intro:'歡迎一般民眾團體15人以上、學校班級單位（幼兒園、國小），來製作DIY戲偶，即可預約體驗台灣皮影文化。',
+    prog1_theme:'<strong>◽主題：</strong>機智的小羊　適合初次接觸皮影戲活動者，演出羊與狼的故事並製作其戲偶',
+    prog1_place:'<strong>◽活動地點：</strong><a href="https://goo.gl/maps/31xPgLSNKmQc7K789" target="_blank" rel="noopener">【影子傳奇皮影文化館】</a>台北市萬華區西園路一段145號B2（龍山文創基地19號展間）～ 歡迎預約場勘',
+    prog1_content:'<strong>◽活動內容及時間：</strong>（時間2.5小時）<br>1、話說皮影事－導覽皮影館<br>2、聽偶共出聲－皮影戲短劇欣賞<br>3、戲偶ＤＩＹ－親子同手做戲偶<br>4、招你來扮戲－邀您上台來體驗',
+    prog1_subsidy:'㊙️企業補助教育推廣專案：優惠方案適用幼兒園及國民小學，相關使用規範，再請私訊詢問。',
+    prog1_note:'＊活動採預約制，請透過ＦＢ粉絲頁「發送訊息」詢問＊',
+    prog1_btn:'火速詢問預約去',
+    prog_photo_caption:'活動花絮<br>（圖片待補）',
+    prog2_heading:'2. 看皮影聽故事－劇團到幼兒園、小學方案',
+    prog2_intro:'劇團透過互動式的皮影表演，吸引著孩子們的目光，一邊欣賞一邊認識了皮影藝術！皮影戲是一門綜合藝術，可結合生活、美術、語文、自然等課程。',
+    prog2_flow:'<strong>◽活動流程：</strong>皮影戲簡介 → 短劇欣賞 → 上台體驗',
+    prog2_duration:'<strong>◽活動時間：</strong>一節課時間',
+    prog2_venue:'<strong>◽場地需求：</strong>可遮蔽陽光場地、投影設備、麥克風音響系統',
+    prog2_size:'<strong>◽建議人數：</strong>90-110人為最佳欣賞',
+    prog2_note:'＊詳細問題，請透過ＦＢ粉絲頁「發送訊息」詢問＊',
+    prog2_btn:'火速詢問去',
+    prog2_photo_caption:'校園活動照片<br>（圖片待補）'
+  },
+  en:{ page_sub:'BOOKING', page_title:'Cultural Experience Programmes', gallery_ph:'Image coming soon',
+    prog1_heading:'1. Shadow Puppet DIY Group Workshop',
+    prog1_intro:'For general public groups of 15+ or school classes (kindergarten &amp; elementary), come make your own shadow puppet and experience Taiwanese shadow puppetry.',
+    prog1_theme:'<strong>Theme:</strong> &ldquo;The Clever Little Lamb&rdquo; &mdash; great for first-timers; performs the story of the lamb and the wolf and makes the puppets.',
+    prog1_place:'<strong>Venue:</strong> <a href="https://goo.gl/maps/31xPgLSNKmQc7K789" target="_blank" rel="noopener">Shadow Legends Culture House</a>, B2, No. 145 Sec. 1 Xiyuan Rd, Wanhua Dist., Taipei (Longshan Cultural Base, Unit 19) &mdash; site visits welcome.',
+    prog1_content:'<strong>Programme (2.5 hrs):</strong><br>1. Introduction &amp; museum tour<br>2. Short shadow play performance<br>3. Puppet-making (parent &amp; child together)<br>4. Audience try-it-yourself segment',
+    prog1_subsidy:'Corporate-sponsored education outreach discounts available for kindergartens and elementary schools &mdash; please message us for details.',
+    prog1_note:'*Booking required &mdash; please message our Facebook page to arrange.',
+    prog1_btn:'Ask &amp; Book Now',
+    prog_photo_caption:'Programme photos<br>(image coming soon)',
+    prog2_heading:'2. Shadow Stories &mdash; Troupe Visits to Kindergartens &amp; Elementary Schools',
+    prog2_intro:'An interactive shadow puppet performance that captivates children while introducing them to the art form &mdash; combining life skills, art, language and nature themes.',
+    prog2_flow:'<strong>Format:</strong> Introduction &rarr; short performance &rarr; on-stage experience',
+    prog2_duration:'<strong>Duration:</strong> One class period',
+    prog2_venue:'<strong>Venue needs:</strong> A shaded space, projector, microphone &amp; sound system',
+    prog2_size:'<strong>Recommended size:</strong> 90&ndash;110 students for the best experience',
+    prog2_note:'*For details, please message our Facebook page.',
+    prog2_btn:'Ask Us Now',
+    prog2_photo_caption:'School visit photos<br>(image coming soon)'
+  },
+  ja:{ page_sub:'BOOKING', page_title:'影絵文化体験プログラム', gallery_ph:'画像準備中',
+    prog1_heading:'1. 影絵で遊ぼう－影絵人形DIY団体プログラム',
+    prog1_intro:'15名以上の一般団体、または学校のクラス単位（幼稚園・小学校）を対象に、影絵人形を手作りしながら台湾の影絵文化を体験していただけます。',
+    prog1_theme:'<strong>◽テーマ：</strong>「機知に富んだ子羊」　初めての方におすすめ。羊と狼の物語を演じ、人形も制作します。',
+    prog1_place:'<strong>◽会場：</strong><a href="https://goo.gl/maps/31xPgLSNKmQc7K789" target="_blank" rel="noopener">影子傳奇皮影文化館</a>（台北市萬華区西園路一段145号B2、龍山文創基地19号）※下見予約可',
+    prog1_content:'<strong>◽内容・時間：</strong>（所要2.5時間）<br>1. 影絵館ガイドツアー<br>2. 影絵劇の鑑賞<br>3. 親子で人形制作<br>4. 舞台体験コーナー',
+    prog1_subsidy:'企業協賛の教育推進プランあり（幼稚園・小学校対象、優待あり）。詳細はメッセージにてお問い合わせください。',
+    prog1_note:'※要予約。Facebookページのメッセージにてお問い合わせください。',
+    prog1_btn:'今すぐ問い合わせ・予約',
+    prog_photo_caption:'活動の様子<br>（画像準備中）',
+    prog2_heading:'2. 影絵で物語を－幼稚園・小学校への出張公演',
+    prog2_intro:'インタラクティブな影絵公演で子どもたちを惹きつけながら、影絵芸術を紹介します。生活・美術・国語・理科など、様々な授業と組み合わせられます。',
+    prog2_flow:'<strong>◽流れ：</strong>影絵の紹介 → 短編公演 → 舞台体験',
+    prog2_duration:'<strong>◽所要時間：</strong>授業1コマ分',
+    prog2_venue:'<strong>◽会場要件：</strong>日光を遮れる場所、プロジェクター、マイク・音響設備',
+    prog2_size:'<strong>◽推奨人数：</strong>90〜110名が最適',
+    prog2_note:'※詳細はFacebookページのメッセージにてお問い合わせください。',
+    prog2_btn:'今すぐ問い合わせ',
+    prog2_photo_caption:'学校公演の様子<br>（画像準備中）'
+  },
+  ko:{ page_sub:'BOOKING', page_title:'그림자극 문화 체험 프로그램', gallery_ph:'이미지 준비 중',
+    prog1_heading:'1. 그림자극 함께 놀기 － 그림자 인형 DIY 단체 프로그램',
+    prog1_intro:'15인 이상 일반 단체 또는 학교 학급 단위(유치원, 초등학교)를 대상으로, 그림자 인형을 직접 만들며 대만 그림자극 문화를 체험할 수 있습니다.',
+    prog1_theme:'<strong>◽주제:</strong> &#39;지혜로운 아기 양&#39; － 처음 접하시는 분께 추천, 양과 늑대 이야기를 공연하고 인형도 직접 만듭니다.',
+    prog1_place:'<strong>◽장소:</strong> <a href="https://goo.gl/maps/31xPgLSNKmQc7K789" target="_blank" rel="noopener">섀도우 레전드 그림자극 문화관</a>(타이베이시 완화구 시위안로 1단 145호 B2, 룽산 문창기지 19호 전시실) － 사전 답사 예약 가능',
+    prog1_content:'<strong>◽내용 및 시간:</strong>（2.5시간）<br>1. 문화관 가이드 투어<br>2. 그림자극 단편 감상<br>3. 부모·자녀 함께 인형 만들기<br>4. 무대 체험 코너',
+    prog1_subsidy:'기업 후원 교육 확산 프로젝트: 유치원 및 초등학교 대상 할인 적용, 자세한 내용은 메시지로 문의해 주세요.',
+    prog1_note:'＊예약제로 운영되며, 페이스북 페이지 메시지로 문의해 주세요.',
+    prog1_btn:'빠른 문의 및 예약',
+    prog_photo_caption:'행사 스냅샷<br>（이미지 준비 중）',
+    prog2_heading:'2. 그림자극으로 이야기 듣기 － 유치원·초등학교 방문 프로그램',
+    prog2_intro:'인터랙티브한 그림자극 공연으로 아이들의 시선을 사로잡으며 그림자극 예술을 소개합니다. 생활, 미술, 국어, 과학 등 다양한 수업과 연계할 수 있습니다.',
+    prog2_flow:'<strong>◽진행 순서:</strong> 그림자극 소개 → 단편 공연 감상 → 무대 체험',
+    prog2_duration:'<strong>◽소요 시간:</strong> 한 교시',
+    prog2_venue:'<strong>◽장소 요건:</strong> 햇빛 차단 가능한 공간, 프로젝터, 마이크·음향 설비',
+    prog2_size:'<strong>◽권장 인원:</strong> 90~110명이 가장 적합',
+    prog2_note:'＊자세한 사항은 페이스북 페이지 메시지로 문의해 주세요.',
+    prog2_btn:'빠른 문의',
+    prog2_photo_caption:'학교 방문 사진<br>（이미지 준비 중）'
+  },
+  fr:{ page_sub:'BOOKING', page_title:'Programmes culturels du théâtre d\'ombres', gallery_ph:'Image à venir',
+    prog1_heading:'1. Atelier collectif DIY de marionnettes d\'ombres',
+    prog1_intro:'Pour les groupes de 15 personnes et plus, ou les classes scolaires (maternelle et primaire) : venez fabriquer votre propre marionnette d\'ombres et découvrir cet art traditionnel taïwanais.',
+    prog1_theme:'<strong>Thème&nbsp;:</strong> «&nbsp;Le petit agneau malin&nbsp;» &mdash; idéal pour une première découverte ; met en scène l\'histoire de l\'agneau et du loup, avec fabrication des marionnettes.',
+    prog1_place:'<strong>Lieu&nbsp;:</strong> <a href="https://goo.gl/maps/31xPgLSNKmQc7K789" target="_blank" rel="noopener">Maison culturelle Shadow Legends</a>, B2, n°145 Sec. 1 Xiyuan Rd, Wanhua, Taipei (Base culturelle de Longshan, salle 19) &mdash; visite préalable possible.',
+    prog1_content:'<strong>Programme (2h30)&nbsp;:</strong><br>1. Visite guidée du musée<br>2. Courte représentation de théâtre d\'ombres<br>3. Fabrication de marionnettes en famille<br>4. Moment d\'expérimentation sur scène',
+    prog1_subsidy:'Programme éducatif subventionné par des entreprises&nbsp;: tarifs réduits pour les maternelles et écoles primaires, contactez-nous par message pour en savoir plus.',
+    prog1_note:'*Sur réservation uniquement &mdash; merci de nous contacter via notre page Facebook.',
+    prog1_btn:'Demander &amp; réserver',
+    prog_photo_caption:'Photos de l\'atelier<br>(image à venir)',
+    prog2_heading:'2. Contes d\'ombres &mdash; Visites en maternelle et primaire',
+    prog2_intro:'Un spectacle interactif de théâtre d\'ombres qui captive les enfants tout en leur faisant découvrir cet art &mdash; combinable avec des cours de vie pratique, d\'art, de langue ou de sciences.',
+    prog2_flow:'<strong>Déroulé&nbsp;:</strong> Introduction &rarr; courte représentation &rarr; expérience sur scène',
+    prog2_duration:'<strong>Durée&nbsp;:</strong> Une période de cours',
+    prog2_venue:'<strong>Besoins matériels&nbsp;:</strong> Espace à l\'abri du soleil, projecteur, micro et sonorisation',
+    prog2_size:'<strong>Effectif recommandé&nbsp;:</strong> 90 à 110 élèves pour une expérience optimale',
+    prog2_note:'*Pour plus de détails, contactez-nous via notre page Facebook.',
+    prog2_btn:'Nous contacter',
+    prog2_photo_caption:'Photos de visites scolaires<br>(image à venir)'
+  }
+};
+</script>
+<script src="js/i18n.js"></script>
+
+</body>
+</html>
