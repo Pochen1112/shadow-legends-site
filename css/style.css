@@ -153,6 +153,12 @@ nav.main-nav a:hover,nav.main-nav a.active{
   .lang-btn{padding:8px 10px;}
 }
 
+/* ---------- 常見問題 FAQ（首頁）---------- */
+.faq-list{max-width:760px;margin:0 auto;}
+.faq-item{padding:18px 0;border-bottom:1px solid rgba(0,0,0,.12);}
+.faq-item h3{font-size:1.08rem;color:var(--lantern-deep);margin:0 0 8px;}
+.faq-item p{margin:0;color:var(--text-soft);}
+
 /* ---------- 回到頂端 TOP 按鈕 ---------- */
 .back-to-top{
   position:fixed;right:18px;bottom:22px;z-index:70;
@@ -283,6 +289,10 @@ section{padding:64px 24px;}
   box-shadow:0 1px 0 rgba(0,0,0,.03);
 }
 .card h3{font-size:1.25rem;margin-bottom:14px;}
+/* 活動卡片的圖片：不裁切、依原圖比例等比縮放（任何尺寸的圖放進來都適用）。
+   圖片寬度會跟著卡片欄位縮放，高度依比例自動決定 */
+.card .img-box{aspect-ratio:auto;overflow:hidden;line-height:0;}
+.card .img-box img{display:block;width:100%;height:auto;object-fit:contain;}
 .card .meta{color:var(--text-soft);font-size:.92rem;}
 @media (max-width:760px){.card{grid-template-columns:1fr;}}
 
