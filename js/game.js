@@ -252,7 +252,7 @@
   }
   CHARS.forEach(prep);
 
-  var cur = CHARS[0], placed = {}, lit = false;
+  var cur = CHARS[0], placed = {}, lit = false, selected = null;   /* selected = 目前「點選」的零件（點選後再點舞台也能放） */
 
   function thumb(p){
     var s = p.slot;
@@ -296,8 +296,20 @@
     $('btnLight').disabled = (n < total);
     $('stageWrap').classList.toggle('complete', n === total);
   }
+  function clearSel(){
+    selected = null;
+    document.querySelectorAll('.part-btn.selected').forEach(function(t){ t.classList.remove('selected'); });
+    document.querySelectorAll('.slot-hit.target').forEach(function(h){ h.classList.remove('target'); });
+  }
+  function select(id){
+    clearSel(); selected = id;
+    var t = document.querySelector('.part-btn[data-id="'+id+'"]'); if(t) t.classList.add('selected');
+    var h = document.querySelector('.slot-hit[data-slot="'+id+'"]'); if(h) h.classList.add('target');
+    setStatus('status_hint');
+  }
   function place(id){
     if(placed[id]) return;
+    if(selected === id) clearSel();
     placed[id] = true;
     var l = $('layer-'+id);
     l.querySelector('.part').innerHTML = cur.byId[id].svg;
@@ -327,7 +339,7 @@
     });
   }
   function reset(){
-    placed = {};
+    placed = {}; selected = null;
     buildStage(); buildTray(); setLight(false); refresh();
   }
   function autoAssemble(){
@@ -350,7 +362,7 @@
     });
   }
   function selectChar(ch){
-    cur = ch; placed = {};
+    cur = ch; placed = {}; selected = null;
     document.querySelectorAll('.char-btn').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-char')===ch.id ? 'true':'false'); });
     buildStage(); buildTray(); setLight(false); refresh();
   }
@@ -414,7 +426,7 @@
     function up(ev){
       var ok = moved && overSlot(ev, id, gw, gh), wasMoved = moved, inStage = overStage(ev);
       end();
-      if(!wasMoved){ flashHit(id, 1400); setStatus('status_hint'); }
+      if(!wasMoved){ select(id); }
       else if(ok){ place(id); }
       else {
         tile.classList.add('shake'); setTimeout(function(){ tile.classList.remove('shake'); }, 450);
@@ -452,6 +464,12 @@
   function init(){
     buildPicker();
     buildStage(); buildTray();
+    /* 點選零件後，直接點舞台上閃爍的框也能放進去（手機、LINE 內建瀏覽器拖曳不穩時用這個） */
+    $('stageWrap').addEventListener('click', function(ev){
+      if(!selected || placed[selected]) return;
+      if(overSlot(ev, selected)){ place(selected); }
+      else { setStatus('status_wrong'); }
+    });
     $('btnAuto').addEventListener('click', autoAssemble);
     $('btnReset').addEventListener('click', reset);
     $('btnLight').addEventListener('click', function(){ setLight(!lit); });
