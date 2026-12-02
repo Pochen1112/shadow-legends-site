@@ -277,7 +277,7 @@
     $('stageWrap').style.setProperty('--ar', (W/H).toFixed(4));
     var html = '<g id="puppet">'+cur.base+cur.tree.map(nodeHtml).join('')+'</g>';
     cur.parts.forEach(function(p){
-      var s = p.slot, pad = 24;
+      var s = p.slot, pad = 32;
       html += '<rect class="slot-hit" data-slot="'+p.id+'" x="'+(s.x-pad)+'" y="'+(s.y-pad)+'" width="'+(s.w+pad*2)+'" height="'+(s.h+pad*2)+'" rx="8"/>';
     });
     $('stage').innerHTML = html;
@@ -361,10 +361,17 @@
     pt.x = ev.clientX; pt.y = ev.clientY;
     return pt.matrixTransform(svg.getScreenCTM().inverse());
   }
-  function overSlot(ev, id){
-    var r = document.querySelector('.slot-hit[data-slot="'+id+'"]').getBBox();
-    var p = svgPoint(ev);
-    return p.x >= r.x && p.x <= r.x+r.width && p.y >= r.y && p.y <= r.y+r.height;
+  /* 判定放對位置：只要「拖曳中的零件」和目標框有明顯重疊就算（不必精準對到中心）。
+     手機上舞台縮小，所以用螢幕像素再把目標框多放寬 18px。 */
+  function overSlot(ev, id, gw, gh){
+    var r = document.querySelector('.slot-hit[data-slot="'+id+'"]').getBoundingClientRect();
+    var m = 18, L=r.left-m, T=r.top-m, R=r.right+m, B=r.bottom+m;
+    if(ev.clientX>=L && ev.clientX<=R && ev.clientY>=T && ev.clientY<=B) return true;
+    if(!gw) return false;
+    var gl=ev.clientX-gw/2, gt=ev.clientY-gh/2, gr=gl+gw, gb=gt+gh;
+    var w=Math.min(gr,R)-Math.max(gl,L), h=Math.min(gb,B)-Math.max(gt,T);
+    if(w<=0||h<=0) return false;
+    return w*h >= 0.2*Math.min(gw*gh,(R-L)*(B-T));
   }
   function overStage(ev){
     var r = $('stageWrap').getBoundingClientRect();
@@ -401,11 +408,11 @@
       if(moved){
         ghost.style.left = (ev.clientX-gw/2)+'px';
         ghost.style.top = (ev.clientY-gh/2)+'px';
-        $('stageWrap').classList.toggle('drop-ready', overSlot(ev, id));
+        $('stageWrap').classList.toggle('drop-ready', overSlot(ev, id, gw, gh));
       }
     }
     function up(ev){
-      var ok = moved && overSlot(ev, id), wasMoved = moved, inStage = overStage(ev);
+      var ok = moved && overSlot(ev, id, gw, gh), wasMoved = moved, inStage = overStage(ev);
       end();
       if(!wasMoved){ flashHit(id, 1400); setStatus('status_hint'); }
       else if(ok){ place(id); }
