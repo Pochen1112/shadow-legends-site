@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>組裝皮影戲偶小遊戲｜影子傳奇劇團</title>
+<meta name="description" content="挑選頭、身體、手臂和腳，拼出屬於你的皮影戲偶，再點燈看光影的魔法。影子傳奇劇團互動小遊戲。">
+<link rel="canonical" href="https://pochen1112.github.io/shadow-legends-site/game.html">
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand">
+        <span class="mark"><img src="images/logo.png" alt="影子傳奇劇團 Logo" onerror="this.style.display='none'"></span>
+        <span data-i18n="brand_name">影子傳奇劇團</span>
+        <small data-i18n="brand_sub">SHADOW LEGENDS DRAMA GROUP</small>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+        <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+        <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+        <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+        <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+        <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+        <a href="game.html" class="active" data-i18n="nav_game">玩皮影 Play</a>
+        <!-- 【回憶泡影】已隱藏。要重新顯示：把下一行前後的註解符號拿掉即可 -->
+        <!-- <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a> -->
+      </nav>
+    </div>
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">🌐 <span id="langCurrent">中文</span></button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" data-lang="zh">繁體中文</button></li>
+        <li><button type="button" data-lang="en">English</button></li>
+        <li><button type="button" data-lang="ja">日本語</button></li>
+        <li><button type="button" data-lang="ko">한국어</button></li>
+        <li><button type="button" data-lang="fr">Français</button></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="sub" data-i18n="page_sub">GAME</div>
+  <h1 data-i18n="page_title">組裝你的皮影戲偶</h1>
+</div>
+
+<section>
+  <p style="text-align:center;color:var(--text-soft);max-width:640px;margin:-20px auto 40px;" data-i18n="intro">挑選頭、身體、手臂和腳，把它們拼成一隻屬於你的皮影戲偶，再點燈看看影子！</p>
+
+  <!-- 角色選擇：按鈕由 js/game.js 自動產生。要新增角色請看 js/game.js 開頭說明 -->
+  <div class="char-picker" id="charPicker"></div>
+
+  <div class="game">
+    <div class="stage-col">
+      <!-- 舞台：不需要修改。零件圖形都在 js/game.js 裡 -->
+      <div class="stage-wrap" id="stageWrap">
+        <svg id="stage" viewBox="0 0 300 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="皮影戲偶組裝舞台"></svg>
+      </div>
+    </div>
+
+    <!-- 零件盤：按住零件拖到左邊的舞台，或點一下直接放上去。要新增零件請看 js/game.js 開頭說明 -->
+    <div class="tray">
+      <h3 class="tray-title" data-i18n="tray_title">零件盤</h3>
+      <!-- 零件由 js/game.js 自動產生（順序每次隨機）。要換角色或零件圖請看 js/game.js 開頭說明 -->
+      <div class="tray-items" id="tray"></div>
+    </div>
+
+    <!-- 狀態文字與按鈕：放在零件盤下方的空白處 -->
+    <div class="panel">
+      <p class="status" id="gameStatus" data-i18n="status_start" aria-live="polite">把零件拖到戲偶上，或直接點一下零件！</p>
+      <div class="controls">
+        <button type="button" id="btnAuto" data-i18n="btn_auto">✨ 自動組裝</button>
+        <button type="button" id="btnLight" class="primary" disabled>
+          <span id="lightOn" data-i18n="btn_light_on">💡 點燈</span><span id="lightOff" data-i18n="btn_light_off" hidden>🌑 關燈</span>
+        </button>
+        <button type="button" id="btnSave" data-i18n="btn_save">⬇ 下載圖片</button>
+        <button type="button" id="btnReset" data-i18n="btn_reset">↺ 重來</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-cta">
+    <h2 data-i18n="cta_title">想親手做一隻真的皮影戲偶嗎？</h2>
+    <p data-i18n="cta_text">影子傳奇劇團提供親子與團體的戲偶 DIY 體驗，歡迎預約。</p>
+    <a class="btn" href="booking.html" data-i18n="cta_btn">了解預約活動</a>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="index.html" data-i18n="nav_home">首頁 Home</a>
+    <a href="news.html" data-i18n="nav_news">最新消息 News</a>
+    <a href="booking.html" data-i18n="nav_booking">校園/團體 預約活動</a>
+    <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
+    <a href="product.html" data-i18n="nav_product">文創品 Product</a>
+    <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
+    <a href="game.html" data-i18n="nav_game">玩皮影 Play</a>
+    <!-- 【回憶泡影】已隱藏。要重新顯示：把下一行前後的註解符號拿掉即可 -->
+    <!-- <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a> -->
+  </nav>
+  <div style="margin-top:8px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  zh:{ page_sub:'GAME',
+    page_title:"組裝你的皮影戲偶",
+    intro:"選一個角色，把零件拖到對的位置，一層一層疊起來，拼出完整的皮影戲偶，再點燈看看光影的魔法！",
+    tray_title:"零件盤（拖到左邊戲偶身上）",
+    p_head:"頭",
+    p_body:"身體",
+    p_deco:"裝飾手",
+    p_upper:"上手臂",
+    p_fore:"前手臂",
+    p_hand:"手掌",
+    p_legs:"腳",
+    btn_auto:"✨ 自動組裝",
+    btn_light_on:"💡 點燈",
+    btn_light_off:"🌑 關燈",
+    btn_save:"⬇ 下載圖片",
+    btn_reset:"↺ 重來",
+    status_start:"把右邊的零件拖到戲偶對的位置，拼出完整的戲偶！",
+    status_partial:"很棒！繼續把剩下的零件放上去～",
+    status_hint:"看，閃爍的虛線框就是這個零件要放的位置！",
+    status_wrong:"不是這裡喔，再試試看！點一下零件會提示位置。",
+    status_done:"完成了！按下「點燈」，看看你的戲偶 ✨",
+    status_lit:"光穿過戲偶，影子就活起來了——戲偶的關節也跟著動了！這就是皮影戲的魔法。",
+    cta_title:"想親手做一隻真的皮影戲偶嗎？",
+    cta_text:"影子傳奇劇團提供親子與團體的戲偶 DIY 體驗，歡迎預約。",
+    cta_btn:"了解預約活動",
+    char_human:"人物",
+    char_dragon:"龍",
+    p_legb:"後腳",
+    p_legf:"前腳",
+    p_seg:"身體",
+    p_dfront:"前手",
+    p_drear:"後手"
+  },
+  en:{ page_sub:'GAME',
+    page_title:"Build Your Shadow Puppet",
+    intro:"Choose a character, drag each part to the right place and stack the layers to build a complete shadow puppet &mdash; then light the lamp to see the magic of light and shadow!",
+    tray_title:"Parts (drag them onto the puppet)",
+    p_head:"Head",
+    p_body:"Body",
+    p_deco:"Decorative arm",
+    p_upper:"Upper arm",
+    p_fore:"Forearm",
+    p_hand:"Hand",
+    p_legs:"Legs",
+    btn_auto:"✨ Auto-assemble",
+    btn_light_on:"💡 Light the lamp",
+    btn_light_off:"🌑 Lamp off",
+    btn_save:"⬇ Save image",
+    btn_reset:"↺ Start over",
+    status_start:"Drag each part from the right onto the right place on the puppet!",
+    status_partial:"Great! Keep placing the remaining parts.",
+    status_hint:"Look &mdash; the blinking dashed box shows where this part goes!",
+    status_wrong:"Not quite here &mdash; try again! Tap a part to see where it goes.",
+    status_done:"Done! Press &ldquo;Light the lamp&rdquo; to see your puppet ✨",
+    status_lit:"Light passes through the puppet and the shadow comes alive &mdash; its joints move too! That is the magic of shadow puppetry.",
+    cta_title:"Want to make a real shadow puppet by hand?",
+    cta_text:"Shadow Legends offers DIY puppet workshops for families and groups. Bookings welcome.",
+    cta_btn:"See booking details",
+    char_human:"Figure",
+    char_dragon:"Dragon",
+    p_legb:"Back leg",
+    p_legf:"Front leg",
+    p_seg:"Body",
+    p_dfront:"Front arm",
+    p_drear:"Rear arm"
+  },
+  ja:{ page_sub:'GAME',
+    page_title:"影絵人形を組み立てよう",
+    intro:"キャラクターを選び、パーツを正しい位置にドラッグして、一枚ずつ重ねて影絵人形を完成させましょう。灯りをつけると、光と影の魔法が見られます！",
+    tray_title:"パーツ（人形の上にドラッグ）",
+    p_head:"頭",
+    p_body:"胴体",
+    p_deco:"飾り腕",
+    p_upper:"上腕",
+    p_fore:"前腕",
+    p_hand:"手",
+    p_legs:"足",
+    btn_auto:"✨ 自動で組み立て",
+    btn_light_on:"💡 灯りをつける",
+    btn_light_off:"🌑 灯りを消す",
+    btn_save:"⬇ 画像を保存",
+    btn_reset:"↺ やり直す",
+    status_start:"右のパーツを、人形の正しい位置にドラッグしましょう！",
+    status_partial:"いい調子！残りのパーツも置いていきましょう。",
+    status_hint:"点滅している点線の枠が、このパーツを置く場所です！",
+    status_wrong:"ここではありません。もう一度試してみましょう！パーツをタップすると場所が分かります。",
+    status_done:"完成！「灯りをつける」を押して人形を見てみましょう ✨",
+    status_lit:"光が人形を通り抜けると影が生き生きと動き出し、関節も動きます！これが影絵の魔法です。",
+    cta_title:"本物の影絵人形を手作りしてみませんか？",
+    cta_text:"影子傳奇劇団では、親子・団体向けの人形づくり体験を行っています。ご予約をお待ちしています。",
+    cta_btn:"予約の詳細を見る",
+    char_human:"人物",
+    char_dragon:"龍",
+    p_legb:"奥の足",
+    p_legf:"手前の足",
+    p_seg:"胴体",
+    p_dfront:"前の腕",
+    p_drear:"後ろの腕"
+  },
+  ko:{ page_sub:'GAME',
+    page_title:"그림자 인형 만들기",
+    intro:"캐릭터를 고르고, 부품을 알맞은 위치로 끌어다 한 겹씩 쌓아 그림자 인형을 완성한 뒤, 불을 켜서 빛과 그림자의 마법을 확인해 보세요!",
+    tray_title:"부품 (인형 위로 끌어다 놓으세요)",
+    p_head:"머리",
+    p_body:"몸통",
+    p_deco:"장식 팔",
+    p_upper:"위팔",
+    p_fore:"아래팔",
+    p_hand:"손",
+    p_legs:"다리",
+    btn_auto:"✨ 자동 조립",
+    btn_light_on:"💡 불 켜기",
+    btn_light_off:"🌑 불 끄기",
+    btn_save:"⬇ 이미지 저장",
+    btn_reset:"↺ 다시 하기",
+    status_start:"오른쪽 부품을 인형의 알맞은 위치로 끌어다 놓으세요!",
+    status_partial:"좋아요! 남은 부품도 올려 보세요.",
+    status_hint:"깜빡이는 점선 상자가 이 부품이 들어갈 자리예요!",
+    status_wrong:"여기가 아니에요. 다시 해 보세요! 부품을 누르면 위치를 알려 줘요.",
+    status_done:"완성! &quot;불 켜기&quot;를 눌러 인형을 확인해 보세요 ✨",
+    status_lit:"빛이 인형을 통과하면 그림자가 살아나고, 관절도 함께 움직입니다! 이것이 그림자극의 마법입니다.",
+    cta_title:"진짜 그림자 인형을 직접 만들어 보고 싶으신가요?",
+    cta_text:"섀도우 레전드 극단은 가족·단체를 위한 인형 DIY 체험을 운영합니다. 예약을 환영합니다.",
+    cta_btn:"예약 안내 보기",
+    char_human:"인물",
+    char_dragon:"용",
+    p_legb:"뒷다리",
+    p_legf:"앞다리",
+    p_seg:"몸통",
+    p_dfront:"앞팔",
+    p_drear:"뒷팔"
+  },
+  fr:{ page_sub:'GAME',
+    page_title:"Assemblez votre marionnette d&rsquo;ombres",
+    intro:"Choisissez un personnage, glissez chaque pi&egrave;ce au bon endroit et empilez les couches pour cr&eacute;er une marionnette compl&egrave;te, puis allumez la lampe pour voir la magie de la lumi&egrave;re et de l&rsquo;ombre&nbsp;!",
+    tray_title:"Pi&egrave;ces (glissez-les sur la marionnette)",
+    p_head:"T&ecirc;te",
+    p_body:"Corps",
+    p_deco:"Bras d&eacute;coratif",
+    p_upper:"Haut du bras",
+    p_fore:"Avant-bras",
+    p_hand:"Main",
+    p_legs:"Jambes",
+    btn_auto:"✨ Assemblage auto",
+    btn_light_on:"💡 Allumer la lampe",
+    btn_light_off:"🌑 &Eacute;teindre",
+    btn_save:"⬇ Enregistrer l&rsquo;image",
+    btn_reset:"↺ Recommencer",
+    status_start:"Glissez chaque pi&egrave;ce de droite au bon endroit sur la marionnette&nbsp;!",
+    status_partial:"Bravo&nbsp;! Placez les pi&egrave;ces restantes.",
+    status_hint:"Regardez&nbsp;: le cadre en pointill&eacute;s clignotant montre o&ugrave; va cette pi&egrave;ce&nbsp;!",
+    status_wrong:"Ce n&rsquo;est pas ici, r&eacute;essayez&nbsp;! Touchez une pi&egrave;ce pour voir sa place.",
+    status_done:"Termin&eacute;&nbsp;! Appuyez sur &laquo;&nbsp;Allumer la lampe&nbsp;&raquo; pour voir votre marionnette ✨",
+    status_lit:"La lumi&egrave;re traverse la marionnette et l&rsquo;ombre prend vie&nbsp;: les articulations bougent aussi&nbsp;! C&rsquo;est la magie du th&eacute;&acirc;tre d&rsquo;ombres.",
+    cta_title:"Envie de fabriquer une vraie marionnette d&rsquo;ombres&nbsp;?",
+    cta_text:"Shadow Legends propose des ateliers de fabrication pour les familles et les groupes. R&eacute;servations bienvenues.",
+    cta_btn:"Voir les r&eacute;servations",
+    char_human:"Personnage",
+    char_dragon:"Dragon",
+    p_legb:"Jambe arri&egrave;re",
+    p_legf:"Jambe avant",
+    p_seg:"Corps",
+    p_dfront:"Bras avant",
+    p_drear:"Bras arri&egrave;re"
+  }
+};
+</script>
+<script src="js/i18n.js"></script>
+<script src="js/game.js"></script>
+
+</body>
+</html>

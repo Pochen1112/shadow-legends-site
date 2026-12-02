@@ -28,35 +28,35 @@
   var COMMON = {
     zh:{
       nav_home:'首頁 Home', nav_news:'最新消息 News', nav_booking:'校園/團體 預約活動',
-      nav_photo:'活動劇照 Photo', nav_product:'文創品 Product', nav_contact:'聯絡 Contact',
+      nav_photo:'活動劇照 Photo', nav_product:'文創品 Product', nav_contact:'聯絡 Contact', nav_game:'玩皮影 Play',
       nav_hakka:'【回憶泡影】客家皮影戲劇',
       brand_name:'影子傳奇劇團', brand_sub:'SHADOW LEGENDS DRAMA GROUP',
       btn_contact_us:'聯絡我們'
     },
     en:{
       nav_home:'Home', nav_news:'News', nav_booking:'Group &amp; School Bookings',
-      nav_photo:'Photos', nav_product:'Shop', nav_contact:'Contact',
+      nav_photo:'Photos', nav_product:'Shop', nav_contact:'Contact', nav_game:'Play',
       nav_hakka:'&ldquo;Bubbles of Memory&rdquo; Hakka Shadow Play',
       brand_name:'Shadow Legends', brand_sub:'SHADOW LEGENDS DRAMA GROUP',
       btn_contact_us:'Contact Us'
     },
     ja:{
       nav_home:'ホーム', nav_news:'お知らせ', nav_booking:'団体・学校予約',
-      nav_photo:'活動写真', nav_product:'グッズ', nav_contact:'お問い合わせ',
+      nav_photo:'活動写真', nav_product:'グッズ', nav_contact:'お問い合わせ', nav_game:'遊んでみよう',
       nav_hakka:'「回憶泡影」客家影絵劇',
       brand_name:'シャドウ・レジェンズ劇団', brand_sub:'SHADOW LEGENDS DRAMA GROUP',
       btn_contact_us:'お問い合わせ'
     },
     ko:{
       nav_home:'홈', nav_news:'소식', nav_booking:'단체·학교 예약',
-      nav_photo:'활동 사진', nav_product:'상품', nav_contact:'문의',
+      nav_photo:'활동 사진', nav_product:'상품', nav_contact:'문의', nav_game:'체험 게임',
       nav_hakka:'「회억포영」객가 그림자극',
       brand_name:'섀도우 레전드 극단', brand_sub:'SHADOW LEGENDS DRAMA GROUP',
       btn_contact_us:'문의하기'
     },
     fr:{
       nav_home:'Accueil', nav_news:'Actualités', nav_booking:'Réservations groupes / écoles',
-      nav_photo:'Photos', nav_product:'Boutique', nav_contact:'Contact',
+      nav_photo:'Photos', nav_product:'Boutique', nav_contact:'Contact', nav_game:'Jouer',
       nav_hakka:'&laquo;&nbsp;Bulles de m&eacute;moire&nbsp;&raquo; Th&eacute;&acirc;tre d&rsquo;ombres hakka',
       brand_name:'Shadow Legends', brand_sub:'SHADOW LEGENDS DRAMA GROUP',
       btn_contact_us:'Contactez-nous'
