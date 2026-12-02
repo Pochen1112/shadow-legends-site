@@ -274,6 +274,7 @@
     var W = cur.viewBox[0], H = cur.viewBox[1];
     $('stage').setAttribute('viewBox','0 0 '+W+' '+H);
     $('stageWrap').style.aspectRatio = W+' / '+H;
+    $('stageWrap').style.setProperty('--ar', (W/H).toFixed(4));
     var html = '<g id="puppet">'+cur.base+cur.tree.map(nodeHtml).join('')+'</g>';
     cur.parts.forEach(function(p){
       var s = p.slot, pad = 24;
@@ -394,7 +395,8 @@
         moved = true; document.body.appendChild(ghost); hit.classList.add('target'); tile.classList.add('dragging');
       }
       if(moved){
-        ghost.style.left = (ev.clientX-48)+'px'; ghost.style.top = (ev.clientY-48)+'px';
+        ghost.style.left = (ev.clientX-48)+'px';
+        ghost.style.top = (ev.clientY-(ev.pointerType==='touch'?118:48))+'px';   /* 手指操作時，零件浮在指尖上方才看得到 */
         $('stageWrap').classList.toggle('drop-ready', overSlot(ev, id));
       }
     }

@@ -7,11 +7,6 @@
   grid-template-areas:"stage tray" "stage panel";grid-template-rows:auto 1fr;
 }
 .stage-col{grid-area:stage;} .tray{grid-area:tray;} .panel{grid-area:panel;align-self:start;}
-/* 手機：舞台 → 狀態與按鈕 → 零件盤（按鈕離舞台近，不用一直捲動） */
-@media (max-width:820px){
-  .game{grid-template-columns:1fr;grid-template-areas:"stage" "panel" "tray";grid-template-rows:auto;gap:8px;}
-}
-
 /* ---- 舞台（影窗）---- */
 .stage-col{max-width:420px;width:100%;margin:0 auto;}
 .stage-wrap{
@@ -114,3 +109,19 @@
 .game-cta{max-width:var(--max-w);margin:56px auto 0;text-align:center;padding:32px 24px;background:#fffaf0;border:1px solid var(--screen-dim);border-radius:var(--radius);}
 .game-cta h2{font-size:1.3rem;margin-bottom:10px;}
 .game-cta p{color:var(--text-soft);margin:0 0 18px;}
+
+/* 手機（直式）：舞台固定在畫面上方、零件盤緊貼在下面，
+   這樣不用捲動就能把零件拖到舞台上；狀態與按鈕放在零件盤之後 */
+@media (max-width:820px){
+  .game{display:block;}
+  .stage-col{position:sticky;top:64px;z-index:20;max-width:none;padding:6px 0;background:var(--bg, #f5ede0);}
+  .stage-wrap{width:min(100%, calc(40vh * var(--ar, .652)));margin:0 auto;}
+  .tray{margin-top:8px;padding:10px;}
+  .tray-title{display:none;}
+  .tray-items{grid-template-columns:repeat(4,1fr);gap:6px;}
+  .part-btn{padding:4px 2px;gap:2px;}
+  .part-btn svg{height:58px;}
+  .part-btn .cap{font-size:.72rem;line-height:1.2;}
+  .panel{margin-top:10px;}
+}
+
