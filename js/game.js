@@ -382,6 +382,10 @@
     var sx = e.clientX, sy = e.clientY, moved = false;
     var ghost = document.createElement('div');
     ghost.className = 'drag-ghost'; ghost.innerHTML = thumb(cur.byId[id]);
+    /* 拖曳中的零件大小 = 它放到舞台上的實際大小，並且中心對準手指／滑鼠，操作點與圖片不會有偏差 */
+    var sc = $('stage').getBoundingClientRect().width / cur.viewBox[0], sl = cur.byId[id].slot;
+    var gw = (sl.w+8)*sc, gh = (sl.h+8)*sc;
+    ghost.style.width = gw+'px'; ghost.style.height = gh+'px';
     var hit = document.querySelector('.slot-hit[data-slot="'+id+'"]');
     function end(){
       window.removeEventListener('pointermove', move);
@@ -395,8 +399,8 @@
         moved = true; document.body.appendChild(ghost); hit.classList.add('target'); tile.classList.add('dragging');
       }
       if(moved){
-        ghost.style.left = (ev.clientX-48)+'px';
-        ghost.style.top = (ev.clientY-(ev.pointerType==='touch'?118:48))+'px';   /* 手指操作時，零件浮在指尖上方才看得到 */
+        ghost.style.left = (ev.clientX-gw/2)+'px';
+        ghost.style.top = (ev.clientY-gh/2)+'px';
         $('stageWrap').classList.toggle('drop-ready', overSlot(ev, id));
       }
     }
