@@ -153,6 +153,13 @@ nav.main-nav a:hover,nav.main-nav a.active{
   .lang-btn{padding:8px 10px;}
 }
 
+/* 聯絡頁海報：直式圖置中，最寬 420px */
+.poster{max-width:420px;margin:0 auto 52px;}
+.poster img{display:block;width:100%;height:auto;border-radius:var(--radius);box-shadow:0 8px 24px rgba(0,0,0,.18);}
+/* 只有 3 張小圖的相簿列：固定 3 欄 */
+.gallery.gallery-3{grid-template-columns:repeat(3,1fr);}
+@media (max-width:520px){.gallery.gallery-3{grid-template-columns:repeat(2,1fr);}}
+
 /* ---------- 常見問題 FAQ（首頁）---------- */
 .faq-list{max-width:760px;margin:0 auto;}
 .faq-item{padding:18px 0;border-bottom:1px solid rgba(0,0,0,.12);}

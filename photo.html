@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>活動劇照 Photo - 影子傳奇劇團</title>
+<title>活動劇照｜影子傳奇劇團 皮影戲演出相簿</title>
+<meta name="description" content="影子傳奇劇團歷年皮影戲演出、校園推廣與體驗活動照片集。">
+<link rel="canonical" href="https://pochen1112.github.io/shadow-legends-site/photo.html">
+<link rel="icon" href="images/logo.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="影子傳奇劇團 Shadow Legends Drama Group">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="活動劇照｜影子傳奇劇團 皮影戲演出相簿">
+<meta property="og:description" content="影子傳奇劇團歷年皮影戲演出、校園推廣與體驗活動照片集。">
+<meta property="og:url" content="https://pochen1112.github.io/shadow-legends-site/photo.html">
+<meta property="og:image" content="https://pochen1112.github.io/shadow-legends-site/images/%E9%A6%96%E9%A0%81/%E9%A6%96%E9%A0%81%E7%85%A7.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -23,7 +34,8 @@
         <a href="photo.html" class="active" data-i18n="nav_photo">活動劇照 Photo</a>
         <a href="product.html" data-i18n="nav_product">文創品 Product</a>
         <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
-        <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+        <!-- 【回憶泡影】已隱藏。要重新顯示：把下一行前後的註解符號拿掉即可 -->
+        <!-- <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a> -->
       </nav>
     </div>
     <div class="lang-switch">
@@ -87,7 +99,8 @@
     <a href="photo.html" data-i18n="nav_photo">活動劇照 Photo</a>
     <a href="product.html" data-i18n="nav_product">文創品 Product</a>
     <a href="contact.html" data-i18n="nav_contact">聯絡 Contact</a>
-    <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a>
+    <!-- 【回憶泡影】已隱藏。要重新顯示：把下一行前後的註解符號拿掉即可 -->
+    <!-- <a href="hakka.html" data-i18n="nav_hakka">【回憶泡影】客家皮影戲劇</a> -->
   </nav>
   <div style="margin-top:8px;">© 影子傳奇劇團 Shadow Legends Drama Group</div>
 </footer>
@@ -196,7 +209,7 @@ var photoList = [
     box.className = 'img-box square';
     var img = document.createElement('img');
     img.src = src;
-    img.alt = '';
+    img.alt = '影子傳奇劇團活動劇照 ' + (index + 1);
     img.loading = 'lazy';
     box.appendChild(img);
     box.addEventListener('click', function(){ openLightbox(index); });
@@ -223,7 +236,7 @@ var photoList = [
   photoList.forEach(function(src, index){
     var t = document.createElement('img');
     t.src = src;
-    t.alt = '';
+    t.alt = '影子傳奇劇團活動劇照縮圖 ' + (index + 1);
     t.addEventListener('click', function(){ showImage(index); });
     thumbsBox.appendChild(t);
   });
