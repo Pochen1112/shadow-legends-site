@@ -51,7 +51,7 @@ p{margin:0 0 1em;}
 }
 .header-inner{
   position:relative;
-  max-width:var(--max-w);margin:0 auto;padding:0 24px;
+  max-width:none;margin:0;padding:0 32px;   /* 頁首滿版：LOGO 靠視窗左邊、語言按鈕靠右邊 */
   display:flex;align-items:center;justify-content:space-between;
   min-height:76px;flex-wrap:wrap;gap:10px 16px;
 }
@@ -63,7 +63,7 @@ p{margin:0 0 1em;}
 /* ---------- 語言切換器 ---------- */
 /* 用 position:absolute 固定在版頭右上角，不加入 flex 排版流程，
    這樣導覽列换行時，語言按鈕永遠維持在同一個位置，不會被擠成新的一行 */
-.lang-switch{position:absolute;top:14px;right:24px;z-index:55;}
+.lang-switch{position:absolute;top:14px;right:32px;z-index:55;}
 .lang-btn{
   background:none;border:1px solid #4a3d2c;color:#e8ddc8;
   padding:8px 14px;border-radius:20px;font-size:.82rem;cursor:pointer;
